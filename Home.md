@@ -3,6 +3,14 @@ Welcome to the ep-2024-web-development wiki!
 ## Inhaltsverzeichnis
 1. [Exposé](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Expos%C3%A9)
 2. [Marktabbild](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Marktabbild)
+
+## Stakeholder Bezeichnungen
+### Kunde
+Eine Person oder Institution, welche die Softwarelösung nutzt und über keine Adminrechte verfügt.
+
+### Admin
+Eine Person, welche administrative Rechte hat. Diese Person ist in der Lage, sich als Admin zu Authentifizieren und kann danach Links erstellen, bearbeiten und auch die Credits von Kunden verwalten.
+
 ## Externe Ressourcen
 
 [Figma Board](https://www.figma.com/board/Lya99vssDGLZr3e9G18EFM/Ep-2024-Entwicklungsprojekt-Web-Development?node-id=0-1&t=rX6fZAFS69NxU99C-1 )
