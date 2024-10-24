@@ -11,7 +11,14 @@ Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden
 -ollie
 
 ## Entwicklungspotenzial
--yassin
+### Lastverteilung
+Bei einer hohen Auslastung des Systems durch übergroße oder einer hohen Anzahl hochgeladener Bilder kann es zu hohen Auslastung kommen. Hier könnte man je nach Bedarf server-seitige Optimierungen oder skalierbare Cloud-Lösungen (Amazon stellt bspw. je nach Nutzung mehr Speicher/Rechenleistung zur Verfügung) in Betracht ziehen.
+
+### Analysen
+In der jetzigen Version ist der Admin lediglich dazu in der Lage die Links für Kunden zu erstellen und wenn nötig Punkte hinzuzufügen. Im Laufe der Zeit könnte man diesem aber auch Analysen des Systems zur Verfügung stellen, das Fragen wie "Welche Bildformate werden besonders oft genutzt?" beantworten kann. Des Weiteren könnten Konfigurationsvorlagen vorliegen die der Nutzer benutzen kann. Darunter fallen ebenfalls Aspekte wie meistgenutzte Formate.
+
+### Speicherung
+Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der geladenen Inhalte. Wenn ein Nutzer ein bereits komprimiertes Bild erneut herunterladen möchte, muss er das momentan erneut komprimieren lassen. Anstatt dessen könnte man Caching verwenden um bereits hochgeladene Bilder nicht erneut komprimieren zu müssen. Dies würde die Benutzerfreundlichkeit steigern, da für den erneuten Download keine Punkte abgezogen werden.
 
 ## Nutzergruppen
 -yassin
