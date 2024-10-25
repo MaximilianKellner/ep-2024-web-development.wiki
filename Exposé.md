@@ -60,11 +60,11 @@ Beruf: Influencer/ Reiseblogger- und vlogger
 
 Familienstand: Ledig, ledig
 
-Berufserfahrung: Engenieur, Stewardess
+Berufserfahrung: Ingenieur, Stewardess
 
 Einkommen: 25.000 € (Jahr)
 
-Mark Phan ist in München geboren worden, hat dann Maschinenbau studiert und anschließend mehrere Jahre in der Industrie gearbeitet. In dieser Zeit hat er durch Reisen nach Vietnam, wo seine Familie urpsrünglich herkommt, das Land und dessen Kultur wiederentdeckt. Auf einer dieser Reisen hat er Cecilia Meier kennengelernt. Sie ist ebenfalls schon immer reisebegeistert gewesen und ist deshalb urpsrünglich Stewardess geworden.
+Mark Phan ist in München geboren, hat Maschinenbau studiert und anschließend mehrere Jahre in der Industrie gearbeitet. In dieser Zeit hat er durch Reisen nach Vietnam, wo seine Familie urpsrünglich herkommt, das Land und dessen Kultur wiederentdeckt. Auf einer dieser Reisen hat er Cecilia Meier kennengelernt. Sie ist ebenfalls schon immer reisebegeistert gewesen und ist deshalb urpsrünglich Stewardess geworden.
 
 Die beiden haben bereits mehrere Länder in Südost-Asien bereist und diese Reisen von Anfang an dokumentiert. Mittlerweile betreiben sie einen Youtube-Kanal, einen Instagramm-Account und einen eigenen Blog, auf dem sie mehrmals wöchentlich Updates von ihrem Alltag auf Reisen posten.
 
