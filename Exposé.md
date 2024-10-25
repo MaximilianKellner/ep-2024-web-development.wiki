@@ -93,7 +93,7 @@ Einkommen: 45.000 € (Jahr)
 
 Johanna Appleboum hat vor zwei Jahren ihren Bachelor in Informatik abgeschlossen und hat seitdem bei einem kleinen Start-Up gearbeitet. Ihr aktuelles Projekt, das sie mitentwickelt hat und nun auch administrativ betreut, fordert sie jeden Tag aufs Neue.
 
-Das Projekt mit dem Namen “OmniMize” realisiert einen Dienst zur Komprimierung von Video-, Bild- und bald auch Audio-Medien. Die Web-App bietet eine minimalistische UI und eine intuitive UX, und ist vor allem auf zwei Nutzergruppen zugeschnitten: Die Nutzer mit sehr speziellen Anforderungen und diejenigen, die einfach nur eine Komprimierung ihrer Dateien brauchen.
+Das Projekt mit dem Namen “OmniMize” realisiert einen Dienst zur Komprimierung von Video-, Bild- und bald auch Audio-Medien. Die Web-App ist vor allem auf viele Nutzergruppen zugeschnitten, z. B. die Nutzer mit sehr speziellen Anforderungen und diejenigen, die einfach nur eine Komprimierung ihrer Dateien brauchen.
 
 Wenn Johanna mal wieder durch die vielen Menupunkte durcklicken muss, verliert sie den Überblick. Sie wünscht sich, dass alle Interaktionsmöglichkeiten über wenige Klicks erreichbar wären und dass sie immer weiß, in welchem Kontext sie sich im Dashboard befindet bzw. welche Informationen für sie gerade relavant sind. Und überhaupt gefällt ihr das regide Design von den meisten Dashboards nicht. Hier würde sie es gut finden, wenn sie eine Möglichkeit hätte, dies nach bei Bedarf jederzeit den persönlichen Wünschen anpassen zu können.
 
