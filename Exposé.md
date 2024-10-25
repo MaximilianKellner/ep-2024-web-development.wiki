@@ -41,3 +41,39 @@ Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der gel
 - Ein einfach zu bedienendes Dashboard oder Admin-Panel, um die Medienkonfigurationen für verschiedene Kunden anzupassen.
 - Möglichkeit, die Nutzung der Plattform zu überwachen (z. B. Anzahl der Conversions, Credit-Verbrauch).
 - Eine flexible Plattform, die sich leicht an unterschiedliche Anforderungen und Workflows anpassen lässt.
+### Weitere Stakeholder
+- Cloud-Dienstleister (für Skalierbarkeit)
+- API-Dienstleister (bei Nutzung von Optimisierungsdiensten)
+- Bundesministerium der Justiz
+    - Urheberrechtsgesetz
+    - gewaltverherrlichende oder pornografische Inhalte
+- DSGVO
+    - Schutz personenbezogener Daten
+
+## Personas
+### Kunde
+Name: Mark Phan, Cecilia Meier
+
+Alter: 33, 31
+
+Beruf: Influencer/ Reiseblogger- und vlogger
+
+Familienstand: Ledig, ledig
+
+Berufserfahrung: Engenieur, Stewardess
+
+Einkommen: 20.000 € / Jahr
+
+Mark Brunner ist in München geboren worden, hat dann Maschinenbau studiert und anschließend mehrere Jahre in der Industrie gearbeitet. In dieser Zeit hat er durch Reisen nach Vietnam, wo seine Familie urpsrünglich herkommt, das Land und dessen Kultur wiederentdeckt. Auf einer dieser Reisen hat er Cecilia Meier kennengelernt. Sie ist ebenfalls schon immer reisebegeistert gewesen und ist deshalb urpsrünglich Stewardess geworden.
+
+Die beiden haben bereits mehrere Länder in Südost-Asien bereist und diese Reisen von Anfang an dokumentiert. Mittlerweile betreiben sie einen Youtube-Kanal, einen Instagramm-Account und einen eigenen Blog, auf dem sie mehrmals wöchentlich Updates von ihrem Alltag auf Reisen posten.
+
+Die beiden hatten die letzten Jahre geld angespart, um aus ihrere Leidenschaft einen Beruf zu machen. Sie verdienen bereits so viel über Werbeeinnahmen und Sponsorings, dass sie fast gänzlich davon leben könnten. So werben sie unter anderem für Hotels und Reiseunternehmen, indem sie Foto- und Video-Stories auf ihren Social Media Kanälen posten.
+
+Den Blog hat Mark selbst entwickelt, da er sich nebenbei ins Webdevelopment- und Webdesign eingearbeitet hat. Hier sieht er ein mögliches zweites finanzielles Standbein, was sich auch gut mit ihrem Lifestyle verbinden lässt. Die Reiseerlebnisse hat er mittels eines Kachel-Layouts realisiert, das Bilder und Videos enthält. Das Laden dauert demensprechend lange.
+
+Mark befürchtet, dass viele Besucher des Blogs schnell die Lust verlieren, während sie so eine “verzögerte User Experience” geboten bekommen. Ein befreundeter Webdesigner hat ihm von der sogenannten Bouncing Rate erzählt. Da Mark und Cecilia direkt auf ihrer Webseite bzw. die dort präsentierten Video- und Bild-Stories für ihre Sponsoren werben, befürchten sie hierdurch finanzielle Einbußen bzw. schlechtere Deals mit den Geschäftspartnern. Auch wird ihre Webseite von Google schlechter gerankt und wird somit noch weniger potenziellen Interessenten und Kunden angezeigt.
+
+Weitere Herausforderungen hat er beim Betreiben seines Instagram-Kanals. Um eine perfekte Darstellung eines Bildes oder eines Videos auf Instagram zu haben, muss es ein bestimmtes Seitenverhältnis haben oder eine bestimmte Größe haben, je nach Kategorie (z. B. Stories, Reels). Da er etwas unorganisiert ist und an einem Tag viele Dateien zusammenkommen, kommt es schon mal vor, dass er hier Fehler beim Bearbeiten der Dateien (mit Photoshop) macht. Dies hat zufolge, dass die Bilder an den Seiten einen weißen Streifen haben und dies unprofessionell wirkt.
+
+Er wünscht sich einen automatisierten Prozess, der ihm die Arbeit des Zuordnens und Anpassens der Medien, abgestimmt auf die einzelnen Kategorien, abnimmt.
