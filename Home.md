@@ -9,7 +9,7 @@ Welcome to the ep-2024-web-development wiki!
 Eine Person oder Institution, welche die Softwarelösung nutzt und über keine Adminrechte verfügt.
 
 ### Admin
-Eine Person, welche administrative Rechte hat. Diese Person ist in der Lage, sich als Admin zu Authentifizieren und kann danach Links erstellen, bearbeiten und auch die Credits von Kunden verwalten.
+Eine Person, welche administrative Rechte hat. Diese Person ist in der Lage, sich als Admin zu authentifizieren und kann danach Links erstellen, bearbeiten und auch die Credits von Kunden verwalten.
 
 ## Externe Ressourcen
 
