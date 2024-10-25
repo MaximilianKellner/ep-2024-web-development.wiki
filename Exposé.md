@@ -8,7 +8,7 @@ Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden
 
 
 ## Funktionen
-| **Endkunde**                                              | **Admin**                                                       |
+| **Kunde**                                              | **Admin**                                                       |
 |-----------------------------------------------------------|------------------------------------------------------------------|
 | Einfache Optimierung ohne Einstellungen tätigen zu müssen | Auf Basis von Kunden-Einstellungen einen personalisierten Link erstellen |
 | Gängige Medientypen (Bild, Audio, Video) optimieren können | Voreingestellte Profile für Nutzergruppen erstellen ("lazy user", "media professional", …) |
