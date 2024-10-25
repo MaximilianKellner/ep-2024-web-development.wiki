@@ -62,7 +62,7 @@ Familienstand: Ledig, ledig
 
 Berufserfahrung: Engenieur, Stewardess
 
-Einkommen: 20.000 € / Jahr
+Einkommen: 25.000 € (Jahr)
 
 Mark Phan ist in München geboren worden, hat dann Maschinenbau studiert und anschließend mehrere Jahre in der Industrie gearbeitet. In dieser Zeit hat er durch Reisen nach Vietnam, wo seine Familie urpsrünglich herkommt, das Land und dessen Kultur wiederentdeckt. Auf einer dieser Reisen hat er Cecilia Meier kennengelernt. Sie ist ebenfalls schon immer reisebegeistert gewesen und ist deshalb urpsrünglich Stewardess geworden.
 
@@ -89,7 +89,7 @@ Familienstand: Ledig
 
 Berufserfahrung: 2 Jahre
 
-Einkommen: 45.000 €
+Einkommen: 45.000 € (Jahr)
 
 Johanna Appleboum hat vor zwei Jahren ihren Bachelor in Informatik abgeschlossen und hat seitdem bei einem kleinen Start-Up gearbeitet. Ihr aktuelles Projekt, das sie mitentwickelt hat und nun auch administrativ betreut, fordert sie jeden Tag aufs Neue.
 
