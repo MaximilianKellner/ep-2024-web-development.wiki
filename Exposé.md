@@ -68,7 +68,7 @@ Mark Brunner ist in München geboren worden, hat dann Maschinenbau studiert und 
 
 Die beiden haben bereits mehrere Länder in Südost-Asien bereist und diese Reisen von Anfang an dokumentiert. Mittlerweile betreiben sie einen Youtube-Kanal, einen Instagramm-Account und einen eigenen Blog, auf dem sie mehrmals wöchentlich Updates von ihrem Alltag auf Reisen posten.
 
-Die beiden hatten die letzten Jahre geld angespart, um aus ihrere Leidenschaft einen Beruf zu machen. Sie verdienen bereits so viel über Werbeeinnahmen und Sponsorings, dass sie fast gänzlich davon leben könnten. So werben sie unter anderem für Hotels und Reiseunternehmen, indem sie Foto- und Video-Stories auf ihren Social Media Kanälen posten.
+Die beiden haben ihre Jobs gekündigt und haben die letzten Jahre Geld angespart, um aus ihrer Leidenschaft einen Beruf zu machen. Sie verdienen bereits so viel über Werbeeinnahmen und Sponsorings, dass sie fast gänzlich davon leben könnten. So werben sie unter anderem für Hotels und Reiseunternehmen, indem sie Foto- und Video-Stories auf ihren Social Media Kanälen posten. 
 
 Den Blog hat Mark selbst entwickelt, da er sich nebenbei ins Webdevelopment- und Webdesign eingearbeitet hat. Hier sieht er ein mögliches zweites finanzielles Standbein, was sich auch gut mit ihrem Lifestyle verbinden lässt. Die Reiseerlebnisse hat er mittels eines Kachel-Layouts realisiert, das Bilder und Videos enthält. Das Laden dauert demensprechend lange.
 
