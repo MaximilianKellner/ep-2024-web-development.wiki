@@ -8,7 +8,17 @@ Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden
 
 
 ## Funktionen
--ollie
+| **Endkunde**                                              | **Admin**                                                       |
+|-----------------------------------------------------------|------------------------------------------------------------------|
+| Einfache Optimierung ohne Einstellungen tätigen zu müssen | Auf Basis von Kunden-Einstellungen einen personalisierten Link erstellen |
+| Gängige Medientypen (Bild, Audio, Video) optimieren können | Voreingestellte Profile für Nutzergruppen erstellen ("lazy user", "media professional", …) |
+| Über einen Link Zugang zum personalisierten Upload- und Optimierungsbereich erhalten | Voreingestellte Profile auf Nutzer anwenden |
+| Verbleibende Credits angezeigt bekommen                   | Nutzerdaten (Link, Link-Ablaufdatum, Credits, Medien, Optimierungs-Details) verwalten und konfigurieren |
+| Möglichkeit, über die Fertigstellung der Optimierung per E-Mail benachrichtigt zu werden | E-Mail-Bereich für Kundenkommunikation |
+| Optimierte Datei herunterladen                            | Automatische Benachrichtigung, wenn die Kunden-Credits einen bestimmten Wert unterschritten haben |
+| Optional: Erweiterte Einstellungen, um die Optimierung zu ändern | Persistente Speicherung (Medien, Kundendaten) |
+| Optional: Erweiterte Einstellungen für Bild-Beschneidung, Helligkeitsanpassung, "schnelle" Optimierung | Login und Logout |
+
 
 ## Entwicklungspotenzial
 ### Lastverteilung
