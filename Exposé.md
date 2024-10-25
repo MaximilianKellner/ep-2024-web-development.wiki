@@ -77,3 +77,30 @@ Mark befürchtet, dass viele Besucher des Blogs schnell die Lust verlieren, wäh
 Weitere Herausforderungen hat er beim Betreiben seines Instagram-Kanals. Um eine perfekte Darstellung eines Bildes oder eines Videos auf Instagram zu haben, muss es ein bestimmtes Seitenverhältnis haben oder eine bestimmte Größe haben, je nach Kategorie (z. B. Stories, Reels). Da er etwas unorganisiert ist und an einem Tag viele Dateien zusammenkommen, kommt es schon mal vor, dass er hier Fehler beim Bearbeiten der Dateien (mit Photoshop) macht. Dies hat zufolge, dass die Bilder an den Seiten einen weißen Streifen haben und dies unprofessionell wirkt.
 
 Er wünscht sich einen automatisierten Prozess, der ihm die Arbeit des Zuordnens und Anpassens der Medien, abgestimmt auf die einzelnen Kategorien, abnimmt.
+
+### Admin
+Name: Johanna Appleboum
+
+Alter: 27
+
+Beruf: Softwareentwicklerin/ Administratorin (Startup mit < 10 Mitarbeitern)
+
+Familienstand: Ledig
+
+Berufserfahrung: 2 Jahre
+
+Einkommen: 45.000 €
+
+Johanna Appleboum hat vor zwei Jahren ihren Bachelor in Informatik abgeschlossen und hat seitdem bei einem kleinen Start-Up gearbeitet. Ihr aktuelles Projekt, das sie mitentwickelt hat und nun auch administrativ betreut, fordert sie jeden Tag aufs Neue.
+
+Das Projekt mit dem Namen “OmniMize” realisiert einen Dienst zur Komprimierung von Video-, Bild- und bald auch Audio-Medien. Die Web-App bietet eine minimalistische UI und eine intuitive UX, und ist vor allem auf zwei Nutzergruppen zugeschnitten: Die Nutzer mit sehr speziellen Anforderungen und diejenigen, die einfach nur eine Komprimierung ihrer Dateien brauchen.
+
+Wenn Johanna mal wieder durch die vielen Menupunkte durcklicken muss, verliert sie den Überblick. Sie wünscht sich, dass alle Interaktionsmöglichkeiten über wenige Klicks erreichbar wären und dass sie immer weiß, in welchem Kontext sie sich im Dashboard befindet bzw. welche Informationen für sie gerade relavant sind. Und überhaupt gefällt ihr das regide Design von den meisten Dashboards nicht. Hier würde sie es gut finden, wenn sie eine Möglichkeit hätte, dies nach bei Bedarf jederzeit den persönlichen Wünschen anpassen zu können.
+
+Wenn gerade viele Kunden die Software nutzen, wirkt sich das auf die Performance der Admin-Sicht aus. Johanna muss dann externe Tools bemühen, um herauszufinden, was genau der Grund für den Performanceverlust ist, seien es netzbedingte Schwierigkeiten (starke Auslastung durch viele Requests) oder eventuell softwarebedingte Probleme (muss diese optimiert werden?). Sie wünscht sich, dass es in der Software-Oberfläche auch eine Möglichkeit gäbe, um dies zu diagnostizieren. Auch wünscht sie sich, dass die Software generell viele Nutzeranfragen verarbeiten könnte, ohne dass man später skalieren muss.
+
+Es ist desöfteren vorgekommen, dass die Kunden die mit ihrem Account verbundene E-Mail Adresse dazu genutzt haben, um so ihren Frust über Bugs und allgemeine Bedienschwierigkeiten mitzuteilen. Das hat das Postfach gefüllt und es fiel Johanna schwer, die Nachrichten richtig zuzuordnen. Sie wünscht sich, dass die Software ihr erleichtert, die Masse an Kunden-Mails richtig zu labeln, sodass sie für jeden Kunden ein Ticket mit dem richtigen Label anlegen kann. Außerdem würde sie sich wünschen, die Software würde die Nachrichten so aufbereiten, dass man das Anliegen des Kunden sofort erkennen würde.
+
+Da Johanna in ihrem Team die einzige Person ist (und es keinen Kunden-Support gibt, da zu teuer, wie immer…), die das Projekt aus der Entwicklerseite betreut, hat sie generell wenig Zeit, um auf Kundenanfragen zu antworten. Da die Kunden keine Einsicht auf ihren Account haben, gehen hier nämlich regelmäßig E-Mails ein, in denen Kunden nach Details zu Vertragsangelegenheiten, zu Änderungen ihrer Konditionen oder Fragen zum Kontostand haben. Johanna wünscht sich, dass das System hier die Beantowrtung automatisiert bzw. es bei wichtigen Systemereignissen, die den Kunden betreffen, diese automatisch darüber benachrichtig würden.
+
+Eine große Herausforderung ist ebenfalls die Einhaltung von personenbezogenen Informationen einerseits und das speichern von Inhalten mit kriminell relevanten Inhalten andererseits. Da Johanna keine Einsicht in die Medien der Kunden hat, wünscht sie sich, dass die Software diese überprüfen könnte und sie bei Verdacht (kriminell relevante Inhalte) darüber informieren würde, sodass die Firma juristische Maßnahmen einleiten kann.
