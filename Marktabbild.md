@@ -1,4 +1,4 @@
-Auflistung von Wettbewerbern und ähnlichen Produkten.
+Auflistung von Wettbewerbern und ähnlichen Produkten mit interessanten features.
 
 <table>
   <thead>
