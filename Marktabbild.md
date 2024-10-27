@@ -20,11 +20,8 @@ Auflistung von Wettbewerbern und ähnlichen Produkten mit interessanten features
       <td>Website für Dateianpassung und Formatänderung</td>
     </tr>
 <tr>
-
-      <td><a href="https://apps.microsoft.com/store/detail/XP89DCGQ3K6VLD?ocid=pdpshare">Microsoft Powertoys->Image Resize</a> </td>
-      <td>
-Grafik 1
-      </td>
+      <td><a href="https://apps.microsoft.com/store/detail/XP89DCGQ3K6VLD?ocid=pdpshare">Microsoft PowerToys-> Image Resize</a> </td>
+      <td><a href="https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Marktabbild/_edit#grafik-1">Grafik 1</a> </td>
       <td>Windows app mit vielen unterfunktionen</td>
     </tr>
 <tr>
