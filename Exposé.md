@@ -56,13 +56,14 @@ Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der gel
 - Möglichkeit, die Nutzung der Plattform zu überwachen (z. B. Anzahl der Conversions, Credit-Verbrauch).
 - Eine flexible Plattform, die sich leicht an unterschiedliche Anforderungen und Workflows anpassen lässt.
 ### Weitere Stakeholder
-- Cloud-Dienstleister (für Skalierbarkeit)
-- API-Dienstleister (bei Nutzung von Optimisierungsdiensten)
-- Bundesministerium der Justiz
-    - Urheberrechtsgesetz
-    - gewaltverherrlichende oder pornografische Inhalte
-- DSGVO
-    - Schutz personenbezogener Daten
+
+| Stakeholder                          | Typ   | Beschreibung                                                                                  |
+|--------------------------------------|------------|-------------------------------------------------------------------------------------------------------|
+| Cloud-Dienstleister                  | Sekundär   | Dienstleister für die Skalierbarkeit der Anwendung in der Cloud.                                      |
+| API-Dienstleister                    | Sekundär   | Anbieter für Optimierungsdienste und zusätzliche Funktionalitäten.                                    |
+| Bundesministerium der Justiz         | Tertiär    | Überwacht die Einhaltung des Urheberrechts und reguliert Inhalte wie Gewaltverherrlichung.            |
+| Europäische Union           | Tertiär     | Regelt den Schutz personenbezogener Daten, um die Privatsphäre der Nutzer sicherzustellen.            |
+| Bundesbeauftragte für den Datenschutz und die Informationsfreiheit        | Tertiär   | Nationale Instanzen zur Überwachung und Umsetzung der DSGVO-Konformität.                              |
 
 ## Personas
 ### Kunde
