@@ -20,20 +20,6 @@ Wenn diese unoptimierten Inhalte hochgeladen werden, können sie das Design stö
 Um dieses Problem zu lösen, wollen wir einen Service aufbauen, welcher es einem Admin ermöglicht, die idealen Attribute für Medien auf der gegebenen Website zu finden und diese einzustellen. Diese Konfiguration soll dann immer für einen Link/Kunden gespeichert werden. Immer wenn der Kunde den Dienst dann über den gegebenen Link mit der gespeicherten Konfiguration aufruft, soll er einfach Dateien hochladen und diese ohne weiteres Wissen konvertieren lassen können. 
 Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden alleine über den Link authentifiziert und zugeordnet. Der Service sollte zudem später ein Creditsystem integrieren, welches den Zugriff auf das System limitiert. Diese Credits werden ebenfalls von Admin-Nutzern verwaltet, welche über einen gesicherten Admin Bereich die Konfiguration sowie die Creditanzahl anpassen können.
 
-
-## Funktionen
-| **Kunde**                                              | **Admin**                                                       |
-|-----------------------------------------------------------|------------------------------------------------------------------|
-| Einfache Optimierung ohne Einstellungen tätigen zu müssen | Auf Basis von Kunden-Einstellungen einen personalisierten Link erstellen |
-| Gängige Medientypen (Bild, Audio, Video) optimieren können | Voreingestellte Profile für Nutzergruppen erstellen ("lazy user", "media professional", …) |
-| Über einen Link Zugang zum personalisierten Upload- und Optimierungsbereich erhalten | Voreingestellte Profile auf Nutzer anwenden |
-| Verbleibende Credits angezeigt bekommen                   | Nutzerdaten (Link, Link-Ablaufdatum, Credits, Medien, Optimierungs-Details) verwalten und konfigurieren |
-| Möglichkeit, über die Fertigstellung der Optimierung per E-Mail benachrichtigt zu werden | E-Mail-Bereich für Kundenkommunikation |
-| Optimierte Datei herunterladen                            | Automatische Benachrichtigung, wenn die Kunden-Credits einen bestimmten Wert unterschritten haben |
-| Optional: Erweiterte Einstellungen, um die Optimierung zu ändern | Persistente Speicherung (Medien, Kundendaten) |
-| Optional: Erweiterte Einstellungen für Bild-Beschneidung, Helligkeitsanpassung, "schnelle" Optimierung | Login und Logout |
-
-
 ## Entwicklungspotenzial
 ### Lastverteilung
 Bei einer hohen Auslastung des Systems durch übergroße oder einer hohen Anzahl hochgeladener Bilder kann es zu hohen Auslastung kommen. Hier könnte man je nach Bedarf server-seitige Optimierungen oder skalierbare Cloud-Lösungen (Amazon stellt bspw. je nach Nutzung mehr Speicher/Rechenleistung zur Verfügung) in Betracht ziehen.
