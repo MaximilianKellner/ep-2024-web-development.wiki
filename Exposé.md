@@ -2,9 +2,9 @@
 
 ## Projektbeteiligte
 ### Professor
-Christian Noss
+[Christian Noss](https://github.com/cnoss)
 ### Mentor
-Volker Schaefer
+[Volker Schaefer](https://github.com/vschaefer)
 ### Projetteam
 [Maximilian Elias Kellner](https://github.com/MaximilianKellner)
 
