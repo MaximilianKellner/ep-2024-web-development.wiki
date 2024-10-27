@@ -42,7 +42,7 @@ Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der gel
 #### Erwartungen
 - Ein einfach zu bedienendes Dashboard oder Admin-Panel, um die Medienkonfigurationen für verschiedene Kunden anzupassen.
 - Möglichkeit, die Nutzung der Plattform zu überwachen (z. B. Anzahl der Conversions, Credit-Verbrauch).
-- Eine flexible Plattform, die sich leicht an unterschiedliche Anforderungen (Formate, ) und Workflows anpassen lässt.
+- Eine flexible Plattform, die sich leicht an unterschiedliche Workflows (Bildgröße, Formate, Qualitätsstufen) anpassen lässt.
 ### Weitere Stakeholder
 
 | Stakeholder                          | Typ   | Beschreibung                                                                                  |
