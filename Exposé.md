@@ -14,7 +14,7 @@
 
 ## Problemstellung
 Nach der Fertigstellung einer Website müssen Inhalte oft regelmäßig angepasst und erweitert werden. Besonders bei Medien wie Fotos und Videos treten jedoch häufig Probleme auf. Kunden fehlt meist das Wissen, um die Dateien in die richtigen Formate, Auflösungen oder Dateigrößen zu konvertieren.
-Wenn diese unoptimierten Inhalte hochgeladen werden, können sie das Design stören, die Performance der Website beeinträchtigen oder aufgrund falscher Formate schlecht oder gar nicht dargestellt werden.
+Wenn diese unoptimierten Inhalte in das CMS hochgeladen werden, können sie das Content-Management-System (CMS) verlangsamen oder den Speicher überfüllen. Manche CMS Systeme lehnen derartige Dateien auch ab, da sie das Design stören, die Performance der Website beeinträchtigen oder aufgrund falscher Formate schlecht oder gar nicht dargestellt werden können.
 
 ## Zielsetzung 
 Um dieses Problem zu lösen, wollen wir einen Service aufbauen, welcher es einem Admin ermöglicht, die idealen Attribute für Medien auf der gegebenen Website zu finden und diese einzustellen. Diese Konfiguration soll dann immer für einen Link/Kunden gespeichert werden. Immer wenn der Kunde den Dienst dann über den gegebenen Link mit der gespeicherten Konfiguration aufruft, soll er einfach Dateien hochladen und diese ohne weiteres Wissen konvertieren lassen können. 
