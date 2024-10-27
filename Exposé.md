@@ -20,6 +20,13 @@ Wenn diese unoptimierten Inhalte in das CMS hochgeladen werden, können sie das 
 Um dieses Problem zu lösen, soll ein Service aufgebaut werden, welcher es einem Admin ermöglicht, die idealen Attribute für Medien auf der gegebenen Website zu finden und diese einzustellen. Diese Konfiguration soll dann jeweils für einen Link/Kunden gespeichert werden. Wenn der Kunde den Dienst über den Link mit einer gespeicherten Konfiguration aufruft, soll er einfach Dateien hochladen und diese ohne weiteres Wissen konvertieren lassen können. 
 Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden alleine über den Link authentifiziert und zugeordnet.
 
+## Probleme und Risiken
+* Das Projekt handhabt große und komplexe Dateitypen. Dabei sind die Hardwareanforderungen vergleichsweise hoch und eine relativ große Speicherkapazität ist von Nöten. Wenn viele Nutzer gleichzeitig auf das System zugreifen könnte dies zu Überlastungen führen. Bei Cloud basierten Lösungen könnten in diesen Peaks zudem extrem hohe Kosten entstehen.
+
+* die Dateien könnten sensible Daten beinhalten. Besonders aus Bilddateien sind leicht personenbezogene Daten zu entnehmen. Diese müssen geschützt werden.
+* Falls das System die Option bietet die Daten zwischenzuspeichern müssen diese redundant gespeichert werden, sodass es keine Datenverluste gibt, wenn Kunden das System zum Zwischenspeichern nutzen und die Originaldatei löschen.
+
+
 ## Entwicklungspotenzial
 ### Lastverteilung
 Bei einer hohen Auslastung des Systems durch übergroße oder einer hohen Anzahl hochgeladener Bilder kann es zu hohen Auslastung kommen. Wenn viele Prozesse um dieselben Ressourcen konkurrieren (z. B. CPU-Kerne oder RAM), kann dies zu Verzögerungen führen, da das Betriebssystem die Ressourcen zwischen den Prozessen aufteilen muss. Darüber hinaus ist es eine rechenintensive Aufgabe Bilder zu komprimieren. Bei mehreren Dateien komt es daher zu einer sehr hohen Auslastung der CPU. Hier könnte man je nach Bedarf server-seitige Optimierungen oder skalierbare Cloud-Lösungen (Amazon stellt bspw. je nach Nutzung mehr Speicher/Rechenleistung zur Verfügung) in Betracht ziehen. Dies wäre für Nutzer mit einer hohen Menge an Bildern von Vorteil, sodass eine Überbeanspruchung des Systems ausbleibt.
