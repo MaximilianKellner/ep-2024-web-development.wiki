@@ -22,13 +22,15 @@ Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden
 
 ## Entwicklungspotenzial
 ### Lastverteilung
-Bei einer hohen Auslastung des Systems durch übergroße oder einer hohen Anzahl hochgeladener Bilder kann es zu hohen Auslastung kommen. Hier könnte man je nach Bedarf server-seitige Optimierungen oder skalierbare Cloud-Lösungen (Amazon stellt bspw. je nach Nutzung mehr Speicher/Rechenleistung zur Verfügung) in Betracht ziehen.
+Bei einer hohen Auslastung des Systems durch übergroße oder einer hohen Anzahl hochgeladener Bilder kann es zu hohen Auslastung kommen. Wenn viele Prozesse um dieselben Ressourcen konkurrieren (z. B. CPU-Kerne oder RAM), kann dies zu Verzögerungen führen, da das Betriebssystem die Ressourcen zwischen den Prozessen aufteilen muss. Darüber hinaus ist es eine rechenintensive Aufgabe Bilder zu komprimieren. Bei mehreren Dateien komt es daher zu einer sehr hohen Auslastung der CPU. Hier könnte man je nach Bedarf server-seitige Optimierungen oder skalierbare Cloud-Lösungen (Amazon stellt bspw. je nach Nutzung mehr Speicher/Rechenleistung zur Verfügung) in Betracht ziehen. Dies wäre für Nutzer mit einer hohen Menge an Bildern von Vorteil, sodass eine Überbeanspruchung des Systems ausbleibt.
 
 ### Analysen
-In der jetzigen Version ist der Admin lediglich dazu in der Lage die Links für Kunden zu erstellen und wenn nötig Punkte hinzuzufügen. Im Laufe der Zeit könnte man diesem aber auch Analysen des Systems zur Verfügung stellen, das Fragen wie "Welche Bildformate werden besonders oft genutzt?" beantworten kann. Des Weiteren könnten Konfigurationsvorlagen vorliegen die der Nutzer benutzen kann. Darunter fallen ebenfalls Aspekte wie meistgenutzte Formate.
+In der ersten Version soll der Admin lediglich dazu in der Lage sein, die Links für Kunden zu erstellen und wenn nötig Punkte hinzuzufügen. Im Laufe der Zeit könnte man diesem aber auch Analysen des Systems zur Verfügung stellen, das Fragen wie "Welche Bildformate werden besonders oft genutzt?" beantworten kann. 
+Wenn man über diese Informationen verfügt, könnte man in späteren Versionen dem Nutzer Konfigurationsvorlagen an die Hand geben (Formate für Instagram-Beiträge, Desktop-Hintergründe, etc.).
+
 
 ### Speicherung
-Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der geladenen Inhalte. Wenn ein Nutzer ein bereits komprimiertes Bild erneut herunterladen möchte, muss er das momentan erneut komprimieren lassen. Anstatt dessen könnte man Caching verwenden um bereits hochgeladene Bilder nicht erneut komprimieren zu müssen. Dies würde die Benutzerfreundlichkeit steigern, da für den erneuten Download keine Punkte abgezogen werden.
+Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der geladenen Inhalte. Wenn ein Nutzer ein bereits komprimiertes Bild erneut herunterladen möchte, muss er das momentan erneut komprimieren lassen. Anstatt dessen könnte man Caching verwenden um bereits hochgeladene Bilder nicht erneut komprimieren zu müssen. Dies würde die Effizienz/Nutzungskomfort steigern, da für den erneuten Download keine Punkte abgezogen werden.
 
 ## Nutzergruppen
 ### Kunden
@@ -40,7 +42,7 @@ Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der gel
 #### Erwartungen
 - Ein einfach zu bedienendes Dashboard oder Admin-Panel, um die Medienkonfigurationen für verschiedene Kunden anzupassen.
 - Möglichkeit, die Nutzung der Plattform zu überwachen (z. B. Anzahl der Conversions, Credit-Verbrauch).
-- Eine flexible Plattform, die sich leicht an unterschiedliche Anforderungen und Workflows anpassen lässt.
+- Eine flexible Plattform, die sich leicht an unterschiedliche Anforderungen (Formate, ) und Workflows anpassen lässt.
 ### Weitere Stakeholder
 
 | Stakeholder                          | Typ   | Beschreibung                                                                                  |
