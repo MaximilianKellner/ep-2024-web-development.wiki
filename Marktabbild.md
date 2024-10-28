@@ -16,7 +16,7 @@ Auflistung von Wettbewerbern und ähnlichen Produkten mit interessanten features
     </tr>
     <tr>
       <td><a href="https://cloudconvert.com/svg-to-webp">cloudconvert</a> </td>
-      <td>Sehr viele Formate und Funktionen werden unterstützt</td>
+      <td>Sehr viele Formate und Funktionen werden unterstützt | Dateiuploads aus Google drive möglich</td>
       <td>Website für Dateianpassung und Formatänderung</td>
     </tr>
 <tr>
