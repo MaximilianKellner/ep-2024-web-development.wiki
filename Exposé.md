@@ -73,27 +73,21 @@ Familienstand: Ledig, ledig
 Berufserfahrung: Ingenieur, Stewardess
 
 Einkommen: 25.000 € (Jahr)
+
 #### Bio
 - Geboren in München, mit vietnamesischen Wurzeln und starkem Interesse an der vietnamesischen Kultur.
 - Studium im Bereich Maschinenbau; danach mehrere Jahre in der Industrie tätig.
 - Leidenschaftlicher Reisender, betreibt gemeinsam mit seiner Partnerin Cecilia Meier einen YouTube-Kanal, Instagram-Account und Blog.
 - Hat seine Website selbst gestaltet und sich Kenntnisse in Webdesign und -entwicklung angeeignet.
 
-#### Goals
-- Aufbau eines beruflichen Standbeins durch Reiseinhalte mit einem Mix aus Social Media und Blog-Plattformen.
-- Sicherstellung einer guten User Experience und Performance des Blogs, um den Traffic zu steigern.
-- Optimierung des Blogs, um von Google besser gerankt zu werden und langfristig höhere Sponsoreneinnahmen zu erzielen.
-
 #### Frustrations
-- Langsame Ladezeiten im Blog durch viele eingebettete Bilder und Videos, was zu hoher Absprungrate (Bounce Rate) führt.
-- Unzureichende Google-Rankings und dadurch weniger Sichtbarkeit und Sponsor-Chancen.
-- Schwierige Bearbeitung und Formatierung von Bildern/Videos für Social-Media-Kategorien; manuelle Anpassungen führen oft zu Fehlern (z. B. weiße Ränder).
+- Langsame Ladezeiten im Blog, hohe Absprungrate, und unzureichende Google-Rankings.
+- Schwierigkeiten bei der korrekten Formatierung und Anpassung von Medieninhalten für verschiedene Social-Media-Plattformen.
 
-#### Needs
-- Automatisierte Lösung zur Medienbearbeitung, die das richtige Seitenverhältnis und die passende Dateigröße für verschiedene Social-Media-Formate übernimmt.
-- Optimierung des Blog-Layouts und schnellere Ladezeiten, um die User Experience zu verbessern und die Absprungrate zu verringern.
-- Effizientere Verwaltung und Anpassung der Medieninhalte für verschiedene Plattformanforderungen.
-
+#### Goals & Needs
+- Aufbau eines beruflichen Standbeins durch Reiseinhalte und Plattformübergreifende Präsenz.
+- Optimierung des Blogs für bessere User Experience, Performance und Google-Rankings, um Traffic und Sponsoreneinnahmen zu steigern.
+- Automatisierte Medienbearbeitung für Social-Media-Formate, um Fehler bei manueller Anpassung zu vermeiden.
 
 ### Admin
 Name: Johanna Appleboum
@@ -107,25 +101,20 @@ Familienstand: Ledig
 Berufserfahrung: 2 Jahre
 
 Einkommen: 45.000 € (Jahr)
-#### Bio
-- Vor zwei Jahren Bachelor in Informatik abgeschlossen, arbeitet seitdem in einem kleinen Start-Up.
-- Verantwortlich für ein Projekt namens “OmniMize” – ein Dienst zur Komprimierung von Video-, Bild- und bald Audio-Medien.
-- Entwickelt und betreut administrativ die Web-App, die eine breite Nutzergruppe anspricht, von Laien bis zu Anwendern mit speziellen Anforderungen.
 
-#### Goals
-- Verbesserte Navigation und Kontextübersicht im Dashboard.
-- Optimierung der Software-Performance für eine hohe Anzahl gleichzeitiger Nutzer.
-- Besseres Kundenmanagement und strukturierte Bearbeitung von Kundenanfragen und -problemen.
-- Sicherstellung der Einhaltung rechtlicher Anforderungen, insbesondere bei der Erkennung krimineller Inhalte.
+#### Bio
+- Bachelor in Informatik, abgeschlossen vor zwei Jahren; seitdem tätig in einem kleinen Start-Up.
+- Verantwortlich für das Projekt „OmniMize“ – ein Dienst zur Komprimierung von Medien (Video, Bild, Audio).
+- Entwickelt und administriert eine Web-App für Nutzer mit verschiedenen Anforderungen.
 
 #### Frustrations
-- Unübersichtliches Dashboard mit zu vielen Menüpunkten und starrem Design.
-- Leistungseinbußen bei hoher Nutzung, ohne klare Ursachenanalyse in der Admin-Oberfläche.
-- Überfülltes Postfach mit Kundenanfragen und Beschwerden, ohne effiziente Möglichkeit zur Kategorisierung und Bearbeitung.
-- Fehlende Unterstützung bei der automatischen Überprüfung von potentiell kriminellen Inhalten.
+- Unübersichtliche Navigation und starres Dashboard-Design.
+- Leistungsprobleme bei hoher Auslastung, ohne Diagnosemöglichkeit in der Admin-Oberfläche.
+- Unstrukturiertes Kundenfeedback im Postfach, schwer zuzuordnen und zu priorisieren.
+- Keine Möglichkeit, kriminelle Inhalte automatisch zu erkennen und rechtzeitig zu melden.
 
-#### Needs
-- Anpassbares Dashboard mit schnellem Zugriff auf alle wesentlichen Funktionen.
-- Integrierte Diagnose-Tools zur Performance-Überwachung direkt in der Software.
-- Automatisierte Verwaltung und Bearbeitung von Kundenanfragen, inklusive Labels und sofort erkennbarer Anliegen.
-- Automatische Erkennung und Meldung krimineller Inhalte zur rechtzeitigen Einleitung juristischer Schritte.
+#### Goals & Needs
+- Effiziente und personalisierte Benutzeroberfläche: Anpassbares Dashboard für schnellen Zugriff und klare Kontextübersicht.
+- Stabile Performance: Tools zur Diagnose und Überwachung der Performance bei hoher Nutzung.
+- Effektive Kundenverwaltung: Automatisierte Bearbeitung und Kategorisierung von Kundenanfragen.
+- Rechtssicherheit: Automatische Erkennung krimineller Inhalte für rechtliche Schritte.
