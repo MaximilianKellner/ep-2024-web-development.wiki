@@ -8,19 +8,23 @@
 * [Yassin El Fraygui](https://github.com/Yasabi04)
 
 ## Problemstellung
-Nach der Fertigstellung einer Website müssen Inhalte oft regelmäßig angepasst und erweitert werden. Besonders bei Medien wie Fotos und Videos treten jedoch häufig Probleme auf. Kunden fehlt meist das Wissen, um die Dateien in die richtigen Formate, Auflösungen oder Dateigrößen zu konvertieren.
+Im gesamten Lebenszyklus einer Website müssen Inhalte oft regelmäßig angepasst und erweitert werden. Besonders bei Medien wie Fotos und Videos treten jedoch häufig Probleme auf. Kunden fehlt meist das Wissen, um die Dateien in die richtigen Formate, Auflösungen oder Dateigrößen zu konvertieren.
 Wenn diese unoptimierten Inhalte in das CMS hochgeladen werden, können sie das Content-Management-System (CMS) verlangsamen oder den Speicher überfüllen. Manche CMS Systeme lehnen derartige Dateien auch ab, da sie das Design stören, die Performance der Website beeinträchtigen oder aufgrund falscher Formate schlecht oder gar nicht dargestellt werden können.
 
 ## Zielsetzung 
-Um dieses Problem zu lösen, soll ein Service aufgebaut werden, welcher es einem Admin ermöglicht, die idealen Attribute für Medien auf der gegebenen Website zu finden und diese einzustellen. Diese Konfiguration soll dann jeweils für einen Link/Kunden gespeichert werden. Wenn der Kunde den Dienst über den Link mit einer gespeicherten Konfiguration aufruft, soll er einfach Dateien hochladen und diese ohne weiteres Wissen konvertieren lassen können. 
+Um dieses Problem zu lösen, soll ein Service aufgebaut werden, welcher es einem Admin ermöglicht, die idealen Parameter für Medien auf der gegebenen Website zu finden und diese einzustellen. Diese Konfiguration soll dann jeweils für einen Link/Kunden gespeichert werden. Wenn der Kunde den Dienst über den Link mit einer gespeicherten Konfiguration aufruft, soll er einfach Dateien hochladen und diese ohne weiteres Wissen konvertieren lassen können. 
 Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden alleine über den Link authentifiziert und zugeordnet.
 
 ## Probleme und Risiken
 * Das Projekt handhabt große und komplexe Dateitypen. Dabei sind die Hardwareanforderungen vergleichsweise hoch und eine relativ große Speicherkapazität ist von Nöten. Wenn viele Nutzer gleichzeitig auf das System zugreifen könnte dies zu Überlastungen führen. Bei Cloud basierten Lösungen könnten in diesen Peaks zudem extrem hohe Kosten entstehen.
 
-* die Dateien könnten sensible Daten beinhalten. Besonders aus Bilddateien sind leicht personenbezogene Daten zu entnehmen. Diese müssen geschützt werden.
-* Falls das System die Option bietet die Daten zwischenzuspeichern müssen diese redundant gespeichert werden, sodass es keine Datenverluste gibt, wenn Kunden das System zum Zwischenspeichern nutzen und die Originaldatei löschen.
+* Uploads von großen Dateien können viel Zeit in Anspruch nehmen. Zudem kann es zu Time-outs. Internetausfällen oder anderen Problemen in dieser Zeit kommen
 
+* Konvertierung zwischen Pixel- und Vectorgrafiken können problematisch sein
+
+* die Dateien könnten sensible Daten beinhalten. Besonders aus Bilddateien sind leicht personenbezogene Daten zu entnehmen. Diese müssen geschützt werden.
+
+* Falls das System die Option bietet die Daten zwischenzuspeichern müssen diese redundant gespeichert werden, sodass es keine Datenverluste gibt, wenn Kunden das System zum Zwischenspeichern nutzen und die Originaldatei löschen.
 
 ## Entwicklungspotenzial
 ### Lastverteilung
