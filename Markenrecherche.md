@@ -37,5 +37,5 @@ Auflistung von Wettbewerbern und ähnlichen Produkten mit interessanten features
   </tbody>
 </table>
 
-### Grafik 1
+### Grafik 1 - Power Toys
 ![grafik](https://github.com/user-attachments/assets/c8f1fa98-8ec6-4201-ba92-1f77bd1ed5f3)
