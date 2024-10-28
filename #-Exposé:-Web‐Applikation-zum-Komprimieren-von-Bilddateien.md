@@ -1,16 +1,11 @@
-# Exposé: Web-Applikation zum Komprimieren von Bilddateien
-
 ## Projektbeteiligte
-### Professor
-[Christian Noss](https://github.com/cnoss)
-### Mentor
+### Betreuer
+[Christian Noss](https://github.com/cnoss),
 [Volker Schaefer](https://github.com/vschaefer)
 ### Projetteam
-[Maximilian Elias Kellner](https://github.com/MaximilianKellner)
-
-[Oliver Russmann](https://github.com/orussmann)
-
-[Yassin El Fraygui](https://github.com/Yasabi04)
+* [Maximilian Elias Kellner](https://github.com/MaximilianKellner)
+* [Oliver Russmann](https://github.com/orussmann)
+* [Yassin El Fraygui](https://github.com/Yasabi04)
 
 ## Problemstellung
 Nach der Fertigstellung einer Website müssen Inhalte oft regelmäßig angepasst und erweitert werden. Besonders bei Medien wie Fotos und Videos treten jedoch häufig Probleme auf. Kunden fehlt meist das Wissen, um die Dateien in die richtigen Formate, Auflösungen oder Dateigrößen zu konvertieren.
