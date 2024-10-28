@@ -73,20 +73,27 @@ Familienstand: Ledig, ledig
 Berufserfahrung: Ingenieur, Stewardess
 
 Einkommen: 25.000 € (Jahr)
+#### Bio
+- Geboren in München, mit vietnamesischen Wurzeln und starkem Interesse an der vietnamesischen Kultur.
+- Studium im Bereich Maschinenbau; danach mehrere Jahre in der Industrie tätig.
+- Leidenschaftlicher Reisender, betreibt gemeinsam mit seiner Partnerin Cecilia Meier einen YouTube-Kanal, Instagram-Account und Blog.
+- Hat seine Website selbst gestaltet und sich Kenntnisse in Webdesign und -entwicklung angeeignet.
 
-Mark Phan ist in München geboren, hat Maschinenbau studiert und anschließend mehrere Jahre in der Industrie gearbeitet. In dieser Zeit hat er durch Reisen nach Vietnam, wo seine Familie urpsrünglich herkommt, das Land und dessen Kultur wiederentdeckt. Auf einer dieser Reisen hat er Cecilia Meier kennengelernt. Sie ist ebenfalls schon immer reisebegeistert gewesen und ist deshalb urpsrünglich Stewardess geworden.
+#### Goals
+- Aufbau eines beruflichen Standbeins durch Reiseinhalte mit einem Mix aus Social Media und Blog-Plattformen.
+- Sicherstellung einer guten User Experience und Performance des Blogs, um den Traffic zu steigern.
+- Optimierung des Blogs, um von Google besser gerankt zu werden und langfristig höhere Sponsoreneinnahmen zu erzielen.
 
-Die beiden haben bereits mehrere Länder in Südost-Asien bereist und diese Reisen von Anfang an dokumentiert. Mittlerweile betreiben sie einen Youtube-Kanal, einen Instagramm-Account und einen eigenen Blog, auf dem sie mehrmals wöchentlich Updates von ihrem Alltag auf Reisen posten.
+#### Frustrations
+- Langsame Ladezeiten im Blog durch viele eingebettete Bilder und Videos, was zu hoher Absprungrate (Bounce Rate) führt.
+- Unzureichende Google-Rankings und dadurch weniger Sichtbarkeit und Sponsor-Chancen.
+- Schwierige Bearbeitung und Formatierung von Bildern/Videos für Social-Media-Kategorien; manuelle Anpassungen führen oft zu Fehlern (z. B. weiße Ränder).
 
-Die beiden haben ihre Jobs gekündigt und haben die letzten Jahre Geld angespart, um aus ihrer Leidenschaft einen Beruf zu machen. Sie verdienen bereits so viel über Werbeeinnahmen und Sponsorings, dass sie fast gänzlich davon leben könnten. So werben sie unter anderem für Hotels und Reiseunternehmen, indem sie Foto- und Video-Stories auf ihren Social Media Kanälen posten. 
+#### Needs
+- Automatisierte Lösung zur Medienbearbeitung, die das richtige Seitenverhältnis und die passende Dateigröße für verschiedene Social-Media-Formate übernimmt.
+- Optimierung des Blog-Layouts und schnellere Ladezeiten, um die User Experience zu verbessern und die Absprungrate zu verringern.
+- Effizientere Verwaltung und Anpassung der Medieninhalte für verschiedene Plattformanforderungen.
 
-Den Blog hat Mark selbst entwickelt, da er sich nebenbei ins Webdevelopment- und Webdesign eingearbeitet hat. Hier sieht er ein mögliches zweites finanzielles Standbein, was sich auch gut mit ihrem Lifestyle verbinden lässt. Die Reiseerlebnisse hat er mittels eines Kachel-Layouts realisiert, das Bilder und Videos enthält. Das Laden dauert demensprechend lange.
-
-Mark befürchtet, dass viele Besucher des Blogs schnell die Lust verlieren, während sie so eine “verzögerte User Experience” geboten bekommen. Ein befreundeter Webdesigner hat ihm von der sogenannten Bouncing Rate erzählt. Da Mark und Cecilia direkt auf ihrer Webseite bzw. die dort präsentierten Video- und Bild-Stories für ihre Sponsoren werben, befürchten sie hierdurch finanzielle Einbußen bzw. schlechtere Deals mit den Geschäftspartnern. Auch wird ihre Webseite von Google schlechter gerankt und wird somit noch weniger potenziellen Interessenten und Kunden angezeigt.
-
-Weitere Herausforderungen hat er beim Betreiben seines Instagram-Kanals. Um eine perfekte Darstellung eines Bildes oder eines Videos auf Instagram zu haben, muss es ein bestimmtes Seitenverhältnis haben oder eine bestimmte Größe haben, je nach Kategorie (z. B. Stories, Reels). Da er etwas unorganisiert ist und an einem Tag viele Dateien zusammenkommen, kommt es schon mal vor, dass er hier Fehler beim Bearbeiten der Dateien (mit Photoshop) macht. Dies hat zufolge, dass die Bilder an den Seiten einen weißen Streifen haben und dies unprofessionell wirkt.
-
-Er wünscht sich einen automatisierten Prozess, der ihm die Arbeit des Zuordnens und Anpassens der Medien, abgestimmt auf die einzelnen Kategorien, abnimmt.
 
 ### Admin
 Name: Johanna Appleboum
@@ -100,19 +107,25 @@ Familienstand: Ledig
 Berufserfahrung: 2 Jahre
 
 Einkommen: 45.000 € (Jahr)
+#### Bio
+- Vor zwei Jahren Bachelor in Informatik abgeschlossen, arbeitet seitdem in einem kleinen Start-Up.
+- Verantwortlich für ein Projekt namens “OmniMize” – ein Dienst zur Komprimierung von Video-, Bild- und bald Audio-Medien.
+- Entwickelt und betreut administrativ die Web-App, die eine breite Nutzergruppe anspricht, von Laien bis zu Anwendern mit speziellen Anforderungen.
 
-Johanna Appleboum hat vor zwei Jahren ihren Bachelor in Informatik abgeschlossen und hat seitdem bei einem kleinen Start-Up gearbeitet. Ihr aktuelles Projekt, das sie mitentwickelt hat und nun auch administrativ betreut, fordert sie jeden Tag aufs Neue.
+#### Goals
+- Verbesserte Navigation und Kontextübersicht im Dashboard.
+- Optimierung der Software-Performance für eine hohe Anzahl gleichzeitiger Nutzer.
+- Besseres Kundenmanagement und strukturierte Bearbeitung von Kundenanfragen und -problemen.
+- Sicherstellung der Einhaltung rechtlicher Anforderungen, insbesondere bei der Erkennung krimineller Inhalte.
 
-Das Projekt mit dem Namen “OmniMize” realisiert einen Dienst zur Komprimierung von Video-, Bild- und bald auch Audio-Medien. Die Web-App ist vor allem auf viele Nutzergruppen zugeschnitten, z. B. die Nutzer mit sehr speziellen Anforderungen und diejenigen, die einfach nur eine Komprimierung ihrer Dateien brauchen.
+#### Frustrations
+- Unübersichtliches Dashboard mit zu vielen Menüpunkten und starrem Design.
+- Leistungseinbußen bei hoher Nutzung, ohne klare Ursachenanalyse in der Admin-Oberfläche.
+- Überfülltes Postfach mit Kundenanfragen und Beschwerden, ohne effiziente Möglichkeit zur Kategorisierung und Bearbeitung.
+- Fehlende Unterstützung bei der automatischen Überprüfung von potentiell kriminellen Inhalten.
 
-Wenn Johanna mal wieder durch die vielen Menupunkte durcklicken muss, verliert sie den Überblick. Sie wünscht sich, dass alle Interaktionsmöglichkeiten über wenige Klicks erreichbar wären und dass sie immer weiß, in welchem Kontext sie sich im Dashboard befindet bzw. welche Informationen für sie gerade relavant sind. Und überhaupt gefällt ihr das starres Design von den meisten Dashboards nicht. Hier würde sie es gut finden, wenn sie eine Möglichkeit hätte, dies nach bei Bedarf jederzeit den persönlichen Wünschen anpassen zu können.
-
-Wenn gerade viele Kunden die Software nutzen, wirkt sich das auf die Performance der Admin-Sicht aus. Johanna muss dann externe Tools bemühen, um herauszufinden, was genau der Grund für den Performanceverlust ist, seien es netzbedingte Schwierigkeiten (starke Auslastung durch viele Requests) oder eventuell softwarebedingte Probleme (muss diese optimiert werden?). Sie wünscht sich, dass es in der Software-Oberfläche auch eine Möglichkeit gäbe, um dies zu diagnostizieren. Auch wünscht sie sich, dass die Software generell viele Nutzeranfragen verarbeiten könnte, ohne dass man später skalieren muss.
-
-Es ist desöfteren vorgekommen, dass die Kunden die mit ihrem Account verbundene E-Mail Adresse dazu genutzt haben, um so ihren Frust über Bugs und allgemeine Bedienschwierigkeiten mitzuteilen. Das hat das Postfach gefüllt und es fiel Johanna schwer, die Nachrichten richtig zuzuordnen. Sie wünscht sich, dass die Software ihr erleichtert, die Masse an Kunden-Mails richtig zu labeln, sodass sie für jeden Kunden ein Ticket mit dem richtigen Label anlegen kann. Außerdem würde sie sich wünschen, die Software würde die Nachrichten so aufbereiten, dass man das Anliegen des Kunden sofort erkennen würde.
-
-Da Johanna in ihrem Team die einzige Person ist (und es keinen Kunden-Support gibt, da zu teuer, wie immer…), die das Projekt aus der Entwicklerseite betreut, hat sie generell wenig Zeit, um auf Kundenanfragen zu antworten. Da die Kunden keine Einsicht auf ihren Account haben, gehen hier nämlich regelmäßig E-Mails ein, in denen Kunden nach Details zu Vertragsangelegenheiten, zu Änderungen ihrer Konditionen oder Fragen zum Kontostand haben. Johanna wünscht sich, dass das System hier die Beantowrtung automatisiert bzw. es bei wichtigen Systemereignissen, die den Kunden betreffen, diese automatisch darüber benachrichtig würden.
-
-Eine große Herausforderung ist ebenfalls die Einhaltung von personenbezogenen Informationen einerseits und das speichern von Inhalten mit kriminell relevanten Inhalten andererseits. Da Johanna keine Einsicht in die Medien der Kunden hat, wünscht sie sich, dass die Software diese überprüfen könnte und sie bei Verdacht (kriminell relevante Inhalte) darüber informieren würde, sodass die Firma juristische Maßnahmen einleiten kann.
-
-Johanna wünscht sich ein anpassbares Dashboard, das alle wichtigen Funktionen schnell zugänglich macht, integrierte Diagnose-Tools zur Performanceüberwachung, sowie eine automatisierte Verwaltung von Kundenanfragen und Benachrichtigungen. Außerdem hätte sie gern eine automatische Erkennung potenziell krimineller Inhalte, um rechtliche Maßnahmen einzuleiten, falls nötig.
+#### Needs
+- Anpassbares Dashboard mit schnellem Zugriff auf alle wesentlichen Funktionen.
+- Integrierte Diagnose-Tools zur Performance-Überwachung direkt in der Software.
+- Automatisierte Verwaltung und Bearbeitung von Kundenanfragen, inklusive Labels und sofort erkennbarer Anliegen.
+- Automatische Erkennung und Meldung krimineller Inhalte zur rechtzeitigen Einleitung juristischer Schritte.
