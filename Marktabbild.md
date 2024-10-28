@@ -25,6 +25,11 @@ Auflistung von Wettbewerbern und ähnlichen Produkten mit interessanten features
       <td>Windows app mit vielen unterfunktionen</td>
     </tr>
 <tr>
+      <td><a href="https://www.picdrop.com/web/de">picdrop</a> </td>
+      <td> -- </td>
+      <td> -- </td>
+    </tr>
+<tr>
       <td>Inhalt</td>
       <td>Inhalt</td>
       <td>Inhalt</td>
