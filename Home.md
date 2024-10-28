@@ -17,4 +17,4 @@ Eine Person, welche administrative Rechte hat. Diese Person ist in der Lage, sic
 
 Figma Design Datei 
 
-[Modulseite] (https://cnoss.github.io/entwicklungsprojekt/)
+[Modulseite](https://cnoss.github.io/entwicklungsprojekt/)
