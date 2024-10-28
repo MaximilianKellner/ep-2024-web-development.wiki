@@ -2,7 +2,8 @@ Welcome to the ep-2024-web-development wiki!
 
 ## Inhaltsverzeichnis
 1. [Exposé](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Expos%C3%A9)
-2. [Marktabbild](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Marktabbild)
+2. [Markenrecherche](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Markenrecherche)
+3. [Projekttagebuch](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Projekttagebuch)
 
 ## Stakeholder Bezeichnungen
 ### Kunde
