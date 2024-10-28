@@ -21,7 +21,7 @@ Auflistung von Wettbewerbern und ähnlichen Produkten mit interessanten features
     </tr>
 <tr>
       <td><a href="https://apps.microsoft.com/store/detail/XP89DCGQ3K6VLD?ocid=pdpshare">Microsoft PowerToys-> Image Resize</a> </td>
-      <td><a href="https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Markenrecherche#grafik-1">Grafik 1</a> </td>
+      <td><a href="https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Markenrecherche#grafik-1---power-toys">Grafik 1</a> </td>
       <td>Windows app mit vielen unterfunktionen</td>
     </tr>
 <tr>
