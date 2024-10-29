@@ -8,8 +8,7 @@
 * [Yassin El Fraygui](https://github.com/Yasabi04)
 
 ## Problemstellung
-Im gesamten Lebenszyklus einer Website müssen Inhalte oft regelmäßig angepasst und erweitert werden. Besonders bei Medien wie Fotos und Videos treten jedoch häufig Probleme auf. Kunden fehlt meist das Wissen, um die Dateien in die richtigen Formate, Auflösungen oder Dateigrößen zu konvertieren.
-Wenn diese unoptimierten Inhalte in das CMS hochgeladen werden, können sie das Content-Management-System (CMS) verlangsamen oder den Speicher überfüllen. Manche CMS Systeme lehnen derartige Dateien auch ab, da sie das Design stören, die Performance der Website beeinträchtigen oder aufgrund falscher Formate schlecht oder gar nicht dargestellt werden können.
+Während des gesamten Lebenszyklus einer Website werden Inhalte meist regelmäßig aktualisiert und erweitert. Insbesondere bei Medien wie Fotos und Videos treten dabei oft technische Herausforderungen auf. Kunden fehlt es häufig an den notwendigen Kenntnissen, um Dateien in die passenden Formate, Auflösungen oder Dateigrößen zu konvertieren. Werden diese nicht optimierten Inhalte in das Content-Management-System (CMS) hochgeladen, kann dies zu einer Verlangsamung des CMS führen oder den Speicherplatz erheblich beanspruchen. Einige CMS lehnen solche Dateien zudem ab, da sie die Gestaltung beeinträchtigen, die Performance der Website negativ beeinflussen oder aufgrund inkompatibler Formate unzureichend oder gar nicht dargestellt werden können.
 
 ## Zielsetzung 
 Um dieses Problem zu lösen, soll ein Service aufgebaut werden, welcher es einem Admin ermöglicht, die idealen Parameter für Medien auf der gegebenen Website zu finden und diese einzustellen. Diese Konfiguration soll dann jeweils für einen Link/Kunden gespeichert werden. Wenn der Kunde den Dienst über den Link mit einer gespeicherten Konfiguration aufruft, soll er einfach Dateien hochladen und diese ohne weiteres Wissen konvertieren lassen können. 
