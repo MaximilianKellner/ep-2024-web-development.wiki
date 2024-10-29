@@ -1,5 +1,3 @@
-# Marktrecherche
-
 ## Ähnliche Dienste
 
 <table>
