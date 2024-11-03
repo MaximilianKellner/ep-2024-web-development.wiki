@@ -5,17 +5,17 @@
 2. [Markenrecherche](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Markenrecherche)
 3. [POCs](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts)
 
+## Ressourcen
+
+[Figma Board](https://www.figma.com/board/Lya99vssDGLZr3e9G18EFM/Ep-2024-Entwicklungsprojekt-Web-Development?node-id=0-1&t=rX6fZAFS69NxU99C-1 )
+
+[Figma Design Datei](https://www.figma.com/design/1d2WAvUdmQzE3XeQE9euPE/Ep-2024-Entwicklungsprojekt-Web-Development---Design?node-id=0-1&t=pSp3DewhavFEzc1A-1)
+
+[Modulseite](https://cnoss.github.io/entwicklungsprojekt/)
+
 ## Stakeholder Bezeichnungen
 ### Kunde
 Eine Person oder Institution, welche die Softwarelösung nutzt und über keine Adminrechte verfügt.
 
 ### Admin
 Eine Person, welche administrative Rechte hat. Diese Person ist in der Lage, sich als Admin zu authentifizieren und kann danach Links erstellen, bearbeiten und auch die Credits von Kunden verwalten.
-
-## Externe Ressourcen
-
-[Figma Board](https://www.figma.com/board/Lya99vssDGLZr3e9G18EFM/Ep-2024-Entwicklungsprojekt-Web-Development?node-id=0-1&t=rX6fZAFS69NxU99C-1 )
-
-Figma Design Datei 
-
-[Modulseite](https://cnoss.github.io/entwicklungsprojekt/)
