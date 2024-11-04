@@ -1,7 +1,7 @@
 <table>
 <thead>
 <tr>
-<th>Woche &amp; Datum</th>
+<th>Woche</th>
 <th>Änderungen</th>
 </tr>
 </thead>
