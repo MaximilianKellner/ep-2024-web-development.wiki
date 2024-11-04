@@ -70,3 +70,6 @@
 
 ### Grafik 1 - Power Toys
 ![grafik](https://github.com/user-attachments/assets/c8f1fa98-8ec6-4201-ba92-1f77bd1ed5f3)
+
+### Grafik 2 - Freepic
+![freepic-erweiterte-einstellungen](https://github.com/user-attachments/assets/76a9d5fe-9832-4dfa-a4ef-8d197f8820cc)
