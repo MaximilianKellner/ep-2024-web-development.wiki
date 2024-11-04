@@ -8,11 +8,11 @@
 * [Yassin El Fraygui](https://github.com/Yasabi04)
 
 ## Problemstellung
-Während des gesamten Lebenszyklus einer Website werden Inhalte meist regelmäßig aktualisiert und erweitert. Insbesondere bei Medien wie Fotos und Videos treten dabei oft technische Herausforderungen auf. Kunden fehlt es häufig an den notwendigen Kenntnissen, um Dateien in die passenden Formate, Auflösungen oder Dateigrößen zu konvertieren. Werden diese nicht optimierten Inhalte in das Content-Management-System (CMS) hochgeladen, kann dies zu einer Verlangsamung des CMS führen oder den Speicherplatz erheblich beanspruchen. Einige CMS lehnen solche Dateien zudem ab, da sie die Gestaltung beeinträchtigen, die Performance der Website negativ beeinflussen oder aufgrund inkompatibler Formate unzureichend oder gar nicht dargestellt werden können.
+Während des gesamten Lebenszyklus einer Website werden Inhalte meist regelmäßig aktualisiert und erweitert. Insbesondere bei Medien wie Fotos und Videos treten dabei oft technische Herausforderungen auf. Service Nutzern fehlt es häufig an den notwendigen Kenntnissen, um Dateien in die passenden Formate, Auflösungen oder Dateigrößen zu konvertieren. Werden diese nicht optimierten Inhalte in das Content-Management-System (CMS) hochgeladen, kann dies zu einer Verlangsamung des CMS führen oder den Speicherplatz erheblich beanspruchen. Einige CMS lehnen solche Dateien zudem ab, da sie die Gestaltung beeinträchtigen, die Performance der Website negativ beeinflussen oder aufgrund inkompatibler Formate unzureichend oder gar nicht dargestellt werden können.
 
 ## Zielsetzung 
-Um dieses Problem zu lösen, soll ein Service aufgebaut werden, welcher es einem Admin ermöglicht, die idealen Parameter für Medien auf der gegebenen Website zu finden und diese einzustellen. Diese Konfiguration soll dann jeweils für einen Link/Kunden gespeichert werden. Wenn der Kunde den Dienst über den Link mit einer gespeicherten Konfiguration aufruft, soll er einfach Dateien hochladen und diese ohne weiteres Wissen konvertieren lassen können. 
-Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden alleine über den Link authentifiziert und zugeordnet.
+Um dieses Problem zu lösen, soll ein Service aufgebaut werden, welcher es einem Content Manager ermöglicht, die idealen Parameter für Medien auf der gegebenen Website zu finden und diese einzustellen. Diese Konfiguration soll dann jeweils für einen Link/ Service Nutzer gespeichert werden. Wenn der Service Nutzer den Dienst über den Link mit einer gespeicherten Konfiguration aufruft, soll er einfach Dateien hochladen und diese ohne weiteres Wissen konvertieren lassen können. 
+Die Service Nutzer sollen bei diesem Service keinen Account erstellen müssen und werden alleine über den Link authentifiziert und zugeordnet.
 
 ## Probleme und Risiken
 * Das Projekt handhabt große und komplexe Dateitypen. Dabei sind die Hardwareanforderungen vergleichsweise hoch und eine relativ große Speicherkapazität ist von Nöten. Wenn viele Nutzer gleichzeitig auf das System zugreifen könnte dies zu Überlastungen führen. Bei Cloud basierten Lösungen könnten in diesen Peaks zudem extrem hohe Kosten entstehen.
@@ -23,14 +23,14 @@ Die Kunden sollen bei diesem Service keinen Account erstellen müssen und werden
 
 * die Dateien könnten sensible Daten beinhalten. Besonders aus Bilddateien sind leicht personenbezogene Daten zu entnehmen. Diese müssen geschützt werden.
 
-* Falls das System die Option bietet die Daten zwischenzuspeichern müssen diese redundant gespeichert werden, sodass es keine Datenverluste gibt, wenn Kunden das System zum Zwischenspeichern nutzen und die Originaldatei löschen.
+* Falls das System die Option bietet die Daten zwischenzuspeichern müssen diese redundant gespeichert werden, sodass es keine Datenverluste gibt, wenn Service Nutzern das System zum Zwischenspeichern nutzen und die Originaldatei löschen.
 
 ## Entwicklungspotenzial
 ### Lastverteilung
 Bei einer hohen Auslastung des Systems durch übergroße oder einer hohen Anzahl hochgeladener Bilder kann es zu hohen Auslastung kommen. Wenn viele Prozesse um dieselben Ressourcen konkurrieren (z. B. CPU-Kerne oder RAM), kann dies zu Verzögerungen führen, da das Betriebssystem die Ressourcen zwischen den Prozessen aufteilen muss. Darüber hinaus ist es eine rechenintensive Aufgabe Bilder zu komprimieren. Bei mehreren Dateien komt es daher zu einer sehr hohen Auslastung der CPU. Hier könnte man je nach Bedarf server-seitige Optimierungen oder skalierbare Cloud-Lösungen (Amazon stellt bspw. je nach Nutzung mehr Speicher/Rechenleistung zur Verfügung) in Betracht ziehen. Dies wäre für Nutzer mit einer hohen Menge an Bildern von Vorteil, sodass eine Überbeanspruchung des Systems ausbleibt.
 
 ### Analysen
-In der ersten Version soll der Admin lediglich dazu in der Lage sein, die Links für Kunden zu erstellen und wenn nötig Punkte hinzuzufügen. Im Laufe der Zeit könnte man diesem aber auch Analysen des Systems zur Verfügung stellen, das Fragen wie "Welche Bildformate werden besonders oft genutzt?" beantworten kann. 
+In der ersten Version soll der Content Manager lediglich dazu in der Lage sein, die Links für Service Nutzer zu erstellen und wenn nötig Punkte hinzuzufügen. Im Laufe der Zeit könnte man diesem aber auch Analysen des Systems zur Verfügung stellen, das Fragen wie "Welche Bildformate werden besonders oft genutzt?" beantworten kann. 
 Wenn man über diese Informationen verfügt, könnte man in späteren Versionen dem Nutzer Konfigurationsvorlagen an die Hand geben (Formate für Instagram-Beiträge, Desktop-Hintergründe, etc.).
 
 
@@ -38,14 +38,14 @@ Wenn man über diese Informationen verfügt, könnte man in späteren Versionen 
 Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der geladenen Inhalte. Wenn ein Nutzer ein bereits komprimiertes Bild erneut herunterladen möchte, muss er das momentan erneut komprimieren lassen. Anstatt dessen könnte man Caching verwenden um bereits hochgeladene Bilder nicht erneut komprimieren zu müssen. Dies würde die Effizienz/Nutzungskomfort steigern, da für den erneuten Download keine Punkte abgezogen werden.
 
 ## Nutzergruppen
-### Kunden
+### Service Nutzer
 #### Erwartungen
 - Eine problemlose Benutzererfahrung, bei der sie nur über einen Link ihre Dateien hochladen und die konvertierten Dateien direkt verwenden können.
 - Sicherer, schneller Zugriff auf die benötigten Funktionen.
 - Transparenz bei der Nutzung von Credits und einfache Handhabung, wenn das Creditsystem aktiv ist.
-### Admin
+### Content Manager
 #### Erwartungen
-- Ein einfach zu bedienendes Dashboard oder Admin-Panel, um die Medienkonfigurationen für verschiedene Kunden anzupassen.
+- Ein einfach zu bedienendes Dashboard oder Control-Panel für den Content Manager, um die Medienkonfigurationen für verschiedene Service Nutzer anzupassen.
 - Möglichkeit, die Nutzung der Plattform zu überwachen (z. B. Anzahl der Conversions, Credit-Verbrauch).
 - Eine flexible Plattform, die sich leicht an unterschiedliche Workflows (Bildgröße, Formate, Qualitätsstufen) anpassen lässt.
 ### Weitere Stakeholder
@@ -59,7 +59,7 @@ Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der gel
 | Bundesbeauftragte für den Datenschutz und die Informationsfreiheit        | Tertiär   | Nationale Instanzen zur Überwachung und Umsetzung der DSGVO-Konformität.                              |
 
 ## Personas
-### Kunde
+### Service Nutzer
 Name: Mark Phan, Cecilia Meier
 
 Alter: 33, 31
@@ -87,12 +87,12 @@ Einkommen: 25.000 € (Jahr)
 - Optimierung des Blogs für bessere User Experience, Performance und Google-Rankings, um Traffic und Sponsoreneinnahmen zu steigern.
 - Automatisierte Medienbearbeitung für Social-Media-Formate, um Fehler bei manueller Anpassung zu vermeiden.
 
-### Admin
+### Content Manager
 Name: Johanna Appleboum
 
 Alter: 27
 
-Beruf: Softwareentwicklerin/ Administratorin (Startup mit < 10 Mitarbeitern)
+Beruf: Softwareentwicklerin/ Content Manager (Startup mit < 10 Mitarbeitern)
 
 Familienstand: Ledig
 
@@ -107,12 +107,12 @@ Einkommen: 45.000 € (Jahr)
 
 #### Frustrations
 - Unübersichtliche Navigation und starres Dashboard-Design.
-- Leistungsprobleme bei hoher Auslastung, ohne Diagnosemöglichkeit in der Admin-Oberfläche.
-- Unstrukturiertes Kundenfeedback im Postfach, schwer zuzuordnen und zu priorisieren.
+- Leistungsprobleme bei hoher Auslastung, ohne Diagnosemöglichkeit in der Content-Manager-Oberfläche.
+- Unstrukturiertes Feedback des Service Nutzers im Postfach, schwer zuzuordnen und zu priorisieren.
 - Keine Möglichkeit, kriminelle Inhalte automatisch zu erkennen und rechtzeitig zu melden.
 
 #### Goals & Needs
 - Effiziente und personalisierte Benutzeroberfläche: Anpassbares Dashboard für schnellen Zugriff und klare Kontextübersicht.
 - Stabile Performance: Tools zur Diagnose und Überwachung der Performance bei hoher Nutzung.
-- Effektive Kundenverwaltung: Automatisierte Bearbeitung und Kategorisierung von Kundenanfragen.
+- Effektive Service-Nutzer-Verwaltung: Automatisierte Bearbeitung und Kategorisierung von Service-Nutzer-Anfragen.
 - Rechtssicherheit: Automatische Erkennung krimineller Inhalte für rechtliche Schritte.
