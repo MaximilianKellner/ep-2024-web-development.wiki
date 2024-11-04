@@ -48,9 +48,16 @@
 <td>
 <ul>
 <li>Wireframes erstellt</li>
-<li>POCs erstellt</li>
 <li>Stakeholder Bezeichnungen pr&auml;zisiert</li>
 <li>Viel genutzte Medienformate recherchiert</li>
+  <li>
+  <p>POCs erstellt:</p>
+    <ul>
+    <li>Dateiübertragung Client --> Server</li>
+    <li>Konvertierung SVG -> WebP</li>
+    <li>mehrere Uploads gleichzeitig</li>
+  </ul>
+  </li>
 </ul>
 </td>
 </tr>
