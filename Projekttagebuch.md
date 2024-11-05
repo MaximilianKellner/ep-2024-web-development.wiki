@@ -84,6 +84,12 @@
       </li>
     </ul>
   </li>
+  <li>Persona überarbeitet:</li>
+  <ul>
+    <li>Fotos ergänzt</li>
+    <li>Needs und goals voneinander getrennt</li>
+    <li>Charaktereigenschaften ergänzt</li>
+    <li>Nutzung von Medien und Technik ergänzt</li>
 </ul>
 </td>
 </tr>
