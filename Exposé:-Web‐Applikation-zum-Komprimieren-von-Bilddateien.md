@@ -60,34 +60,66 @@ Ein weiterer Aspekt zur Verbesserung unseres Systems ist die Speicherung der gel
 
 ## Personas
 ### Service Nutzer
-Name: Mark Phan, Cecilia Meier
 
-Alter: 33, 31
+<img src="https://github.com/user-attachments/assets/fa72bde5-467d-49a2-b236-b956d30a0c0a" alt="Asian man holding a camera looking for a good image motif" width="500">
+
+Name: Mark Phan
+
+Alter: 33
 
 Beruf: Influencer/ Reiseblogger- und vlogger
 
-Familienstand: Ledig, ledig
+Familienstand: Ledig
 
-Berufserfahrung: Ingenieur, Stewardess
+Berufserfahrung: Ingenieur
 
 Einkommen: 25.000 € (Jahr)
 
 #### Bio
-- Geboren in München, mit vietnamesischen Wurzeln und starkem Interesse an der vietnamesischen Kultur.
-- Studium im Bereich Maschinenbau; danach mehrere Jahre in der Industrie tätig.
-- Leidenschaftlicher Reisender, betreibt gemeinsam mit seiner Partnerin Cecilia Meier einen YouTube-Kanal, Instagram-Account und Blog.
-- Hat seine Website selbst gestaltet und sich Kenntnisse in Webdesign und -entwicklung angeeignet.
+- Geboren in München, mit vietnamesischen Wurzeln und starkem Interesse an der vietnamesischen Kultur
+- Studium im Bereich Maschinenbau; danach mehrere Jahre in der Industrie tätig
+- Leidenschaftlicher Reisender, betreibt gemeinsam mit seiner Partnerin Cecilia Meier einen YouTube-Kanal, Instagram-Account und Blog
+- Hat seinen Job gekündigt, um Vollzeit-Resevlogger zu sein
+- Hat seine Website selbst gestaltet und sich Kenntnisse in Webdesign und -entwicklung angeeignet
+
+#### Charaktereigenschaften
+- Diszipliniert
+- Reiselustig
+- Weltoffen
+- Anpassungsfähig
+- Kreativ
+- Perfektionistisch
+- Unorganisiert
+- Stressanfällig
+
+#### Nutzung von Medien und Technik
+- Laptop (MacBook Pro)
+- Smartphone (iPhone)
+- Nikon Z30, Rode SmartLav+, GoPro
+- Wordpress
+- YouTube, Instagram, Twitter
+- Google Sheets
+- ChatGPT
+- Discord
 
 #### Frustrations
-- Langsame Ladezeiten im Blog, hohe Absprungrate, und unzureichende Google-Rankings.
-- Schwierigkeiten bei der korrekten Formatierung und Anpassung von Medieninhalten für verschiedene Social-Media-Plattformen.
+- Langsame Ladezeiten im Blog
+- hohe Absprungrate
+- unzureichende Google-Rankings
+- Schwierigkeiten bei der korrekten Formatierung und Anpassung von Medieninhalten für verschiedene Social-Media-Plattformen
 
-#### Goals & Needs
-- Aufbau eines beruflichen Standbeins durch Reiseinhalte und Plattformübergreifende Präsenz.
-- Optimierung des Blogs für bessere User Experience, Performance und Google-Rankings, um Traffic und Sponsoreneinnahmen zu steigern.
-- Automatisierte Medienbearbeitung für Social-Media-Formate, um Fehler bei manueller Anpassung zu vermeiden.
+#### Goals
+- Optimierung des Blogs für bessere User Experience, Performance und Google-Rankings, um Traffic und Sponsoreneinnahmen zu steigern
+- Fehler bei manueller Anpassung zu vermeiden
+- Medien an die Format- und Qualitätsanforderunge der jeweiligen Socia-Media Kanäle anpassen
+
+#### Needs
+- Automatisierte Medienbearbeitung für Social-Media-Formate mit Kategoriesierung und Anpassung
 
 ### Content Manager
+
+<img src="https://github.com/user-attachments/assets/025f964f-928b-402d-855c-6a76e1890e83" alt="Woman with glasses sitting at a table looking at a laptop screen" width="500">
+
 Name: Johanna Appleboum
 
 Alter: 27
@@ -101,18 +133,45 @@ Berufserfahrung: 2 Jahre
 Einkommen: 45.000 € (Jahr)
 
 #### Bio
-- Bachelor in Informatik, abgeschlossen vor zwei Jahren; seitdem tätig in einem kleinen Start-Up.
-- Verantwortlich für das Projekt „OmniMize“ – ein Dienst zur Komprimierung von Medien (Video, Bild, Audio).
-- Entwickelt und administriert eine Web-App für Nutzer mit verschiedenen Anforderungen.
+- Bachelor in Informatik, abgeschlossen vor zwei Jahren; seitdem tätig in einem kleinen Start-Up
+- Verantwortlich für das Projekt „OmniMize“ – ein Dienst zur Komprimierung von Medien (Video, Bild, Audio)
+- Entwickelt und administriert eine Web App für Nutzer mit verschiedenen Anforderungen
+
+#### Charaktereigenschaften
+- Zuverlässig
+- Gewissenhaft
+- Engagiert
+- Eigenständig
+- Kritisch denkend
+- Verantwortungsbewusst
+- Übervorsichtig
+- Kontrollbedürftig
+
+#### Nutzung von Medien und Technik
+- Laptop (Linux), Multi-Monitor Setup
+- Smartphone (Android)
+- AWS
+- Jetbrains IDEs
+- Docker
+- Slack
 
 #### Frustrations
-- Unübersichtliche Navigation und starres Dashboard-Design.
-- Leistungsprobleme bei hoher Auslastung, ohne Diagnosemöglichkeit in der Content-Manager-Oberfläche.
-- Unstrukturiertes Feedback des Service Nutzers im Postfach, schwer zuzuordnen und zu priorisieren.
-- Keine Möglichkeit, kriminelle Inhalte automatisch zu erkennen und rechtzeitig zu melden.
+- Unübersichtliche Navigation
+- starres Dashboard-Design
+- Leistungsprobleme bei hoher Auslastung, ohne Diagnosemöglichkeit in der Content-Manager-Oberfläche
+- Unstrukturiertes Feedback des Service Nutzers im Postfach, das schwer zuzuordnen und zu priorisieren
+- Keine Möglichkeit, kriminelle Inhalte automatisch zu erkennen und rechtzeitig zu melden
 
-#### Goals & Needs
-- Effiziente und personalisierte Benutzeroberfläche: Anpassbares Dashboard für schnellen Zugriff und klare Kontextübersicht.
-- Stabile Performance: Tools zur Diagnose und Überwachung der Performance bei hoher Nutzung.
-- Effektive Service-Nutzer-Verwaltung: Automatisierte Bearbeitung und Kategorisierung von Service-Nutzer-Anfragen.
-- Rechtssicherheit: Automatische Erkennung krimineller Inhalte für rechtliche Schritte.
+#### Goals
+- optimale User Experience
+- effizientes Arbeiten
+- Verbesserungspotential für Softwareupdates identifizieren
+- repetitive Arbeit eliminieren
+- schädliche Inhalte finden
+
+#### Needs
+- Medienoptimierung ohne Einbrüche in Geschwindigkeit und Responsivität des Systems
+- Anpassbares Dashboard für schnellen Zugriff und klare Kontextübersicht
+- Tools zur Diagnose und Überwachung der Performance bei hoher Nutzung
+- Automatisierte Bearbeitung und Kategorisierung von Service-Nutzer-Anfragen (Ticket-System)
+- Automatische Erkennung krimineller Inhalte für rechtliche Schritte
