@@ -68,7 +68,7 @@
         <li>KI-generierte Bilder</li>
       <li>Designer, Editor, Retuschierer</li>
       </ul>
-<a href="freepik">Grafik 2</a>
+<a href="#freepik">Grafik 2</a>
      </td>
     <td>Freepik ist eine Bilddatenbank und Bildplattform. Freepik bietet Fotos, Illustrationen und Vektorbilder.
     </td>
