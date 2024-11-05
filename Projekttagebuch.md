@@ -77,7 +77,7 @@
         Benachrichtigung an user senden (E-Mail, Push Notification)
       </li>
       <li>
-        Zip-Download/ Enzel-Download
+        Zip-/ Einzel-Download
       </li>
       <li>
         Upload-Fortschritt anzeigen
@@ -91,6 +91,7 @@
     <li>Charaktereigenschaften ergänzt</li>
     <li>Nutzung von Medien und Technik ergänzt</li>
 </ul>
+<li>Marktrecherche erweitert (Dashboards)</li>
 </td>
 </tr>
 </tbody>
