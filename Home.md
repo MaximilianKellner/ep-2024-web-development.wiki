@@ -14,8 +14,8 @@
 [Modulseite](https://cnoss.github.io/entwicklungsprojekt/)
 
 ## Stakeholder Bezeichnungen
-### Kunde
+### Service Nutzer
 Eine Person oder Institution, welche die Softwarelösung nutzt und über keine Adminrechte verfügt.
 
-### Admin
-Eine Person, welche administrative Rechte hat. Diese Person ist in der Lage, sich als Admin zu authentifizieren und kann danach Links erstellen, bearbeiten und auch die Credits von Kunden verwalten.
+### Content Manager
+Eine Person, welche administrative Rechte hat. Diese Person ist in der Lage, sich als Content Manager zu authentifizieren und kann danach Links erstellen, bearbeiten und auch die Credits vom Service Nutzer verwalten.
