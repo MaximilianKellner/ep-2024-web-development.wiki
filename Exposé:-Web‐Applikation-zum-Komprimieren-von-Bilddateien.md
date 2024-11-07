@@ -2,7 +2,7 @@
 ### Betreuer
 [Christian Noss](https://github.com/cnoss),
 [Volker Schaefer](https://github.com/vschaefer)
-### Projetteam
+### Projektteam
 * [Maximilian Elias Kellner](https://github.com/MaximilianKellner)
 * [Oliver Russmann](https://github.com/orussmann)
 * [Yassin El Fraygui](https://github.com/Yasabi04)
