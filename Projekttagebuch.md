@@ -92,6 +92,7 @@
     <li>Nutzung von Medien und Technik ergänzt</li>
 </ul>
 <li>Marktrecherche erweitert (Dashboards)</li>
+<li>POCs definiert</li>
 </td>
 </tr>
 </tbody>
