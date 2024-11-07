@@ -32,6 +32,14 @@
 <td>--</td>
 <td>--</td>
 </tr>
+
+<tr>
+<td><a href="https://tinyjpg.com/">TinyJpg</a></td>
+<td><a href="#tinyjpg">Grafik 2</a></td>
+<td>Simple Nutzererfahrung</td>
+<td>Website, welche es sehr einfach zu ermöglicht</td>
+</tr>
+
 <tr>
 <td><a href="https://ewww.io/">EWWW Image Optimizer</a></td>
 <td>
@@ -96,6 +104,8 @@
 ### Grafik 1 - Power Toys
 <img src="https://github.com/user-attachments/assets/c8f1fa98-8ec6-4201-ba92-1f77bd1ed5f3" id="power_toys">
 
+### Grafik 2 - TinyJpg
+<img src="https://github.com/user-attachments/assets/7430572e-15a6-4362-bd5f-202dbb04c1f2" id="tinyjpg">
 
-### Grafik 2 - Freepik
+### Grafik 3 - Freepik
 <img src="https://github.com/user-attachments/assets/76a9d5fe-9832-4dfa-a4ef-8d197f8820cc" id="freepik">
