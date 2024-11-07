@@ -170,7 +170,7 @@ Das Ziel dieses Proof of Concepts ist es, einen erfolgreichen Upload vom Client 
 * Push Notification Service
 
 ### Success Criteria:
-* Die Registrierung und das Empfangen der Push Notifications kann von Devices mit Android OS und iOS geschehen.
+* Das Empfangen der Push Notifications kann von Devices mit Android OS und iOS geschehen.
 * Die Benachrichtigung über den Status des Konvertierung erscheint auf dem Device-Screen in wenigen Minuten nach Vollendung der Konvertierung.
 * Der in der Push Notification enthaltene Link öffnet den Browser, der die Webseite mit dem persönlichen Upload-Bereich des Service Nutzers öffnet.
 * Der in der Push Notification enthaltene Link (nicht der selbe wie oben) öffnet den Browser, der den Download initiiert (nur letzter Konvertierungsauftrag).
