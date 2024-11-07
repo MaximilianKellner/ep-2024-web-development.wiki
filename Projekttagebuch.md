@@ -93,6 +93,7 @@
 </ul>
 <li>Marktrecherche erweitert (Dashboards)</li>
 <li>POCs definiert</li>
+<li>Ablaufdiagramm für Userflow 1</li>
 </td>
 </tr>
 </tbody>
