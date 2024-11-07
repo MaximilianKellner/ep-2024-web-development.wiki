@@ -111,3 +111,43 @@ Das Ziel dieses Proof of Concepts ist es, einen erfolgreichen Upload vom Client 
    * Wenn die Dateigröße des (Batch-)Uploads das verfügbare Upload-Limit übersteigt, wird dem Nutzer dies unmittelbar angezeigt.
    * Wenn der Client-Request länger als 10 Sekunden keine Datenpakete sendet, antwortet Server mit Statuscode 408, wird die Verbindung geschlossen und dem Nutzer eine entsprechende Meldung angezeigt → Upload neu starten.
 
+Darstellung Uploadfortschritt: 
+
+  
+
+1. Ladeleiste (Progress Bar): 
+
+   - Einfachste Variante, bei der die Fortschrittsanzeige als horizontale Leiste dargestellt wird. 
+
+   - Der Füllstand der Leiste korreliert direkt mit dem aktuellen Uploadfortschritt. 
+
+   - Gut geeignet für einzelne Dateien oder kleine Bildserien. 
+
+  
+
+2. Prozentzahl: 
+
+   - Zusätzlich zur Ladeleiste kann der aktuelle Fortschritt in Prozent angezeigt werden. 
+
+   - Gibt dem Nutzer eine präzisere Rückmeldung zum Uploadstatus. 
+
+   - Besonders hilfreich bei größeren Dateien oder Batchuploads. 
+
+ 
+
+  
+
+3. Geschwindigkeitsanzeige: 
+
+   - Neben dem reinen Fortschritt kann auch die Uploadgeschwindigkeit visualisiert werden. 
+
+   - Dies gibt dem Nutzer einen Eindruck von der Dauer des gesamten Uploads. 
+
+   - Kann bei langsamen Netzwerkverbindungen beruhigend wirken. 
+
+  
+
+4. Verbleibende Zeit: 
+
+   - Basierend auf der Uploadgeschwindigkeit kann auch die voraussichtliche verbleibende Zeit bis zum Abschluss des Uploads angezeigt werden. 
+
