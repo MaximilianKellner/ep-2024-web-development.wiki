@@ -29,8 +29,29 @@ Das Testen eines der Dateiübertragung zwischen Client und Server. Zudem die Aus
 * Der Server empfängt und speichert die Datei korrekt und vollständig.
 * Der Client erhält eine Bestätigung der erfolgreichen Übertragung.
 
-## Zip-Ordner vs. Einzeldownloads 
 
+***
+
+
+## Konvertierung Rastergrafik zu Vektorgrafik (WebP -> SVG)
+
+### Problem:
+Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen. Bei Vektorgrafiken gibt es verschiedene Layer welche sich überdecken. bei Rastergrafiken gibt es nur voneinander unabhängige Pixel. 
+
+### Scope:
+* Die Konvertierung von (WebP-)Bildern in das SVG-Format auf dem Server.
+
+### Resources:
+* Server mit Konvertierungs-Software und ausreichender Speicherkapazität
+* Testdaten
+
+### Success Criteria:
+* Der Server verarbeitet die Datei und konvertiert sie erfolgreich in das SVG-Format.
+
+***
+
+
+## Zip-Ordner vs. Einzeldownloads 
   
 
 ### Zip-Ordner 
