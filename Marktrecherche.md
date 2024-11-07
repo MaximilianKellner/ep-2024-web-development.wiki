@@ -35,8 +35,10 @@
 
 <tr>
 <td><a href="https://tinyjpg.com/">TinyJpg</a></td>
-<td><a href="#tinyjpg">Grafik 2</a></td>
-<td>Simple Nutzererfahrung</td>
+<td>
+<a href="#tinyjpg">Grafik 2</a>
+Simple Nutzererfahrung
+</td>
 <td>Website, welche es sehr einfach zu ermöglicht</td>
 </tr>
 
