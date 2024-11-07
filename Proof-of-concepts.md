@@ -10,22 +10,24 @@
 ***
 
 ## Dateiübertragung vom Client zum Server
-### Beschreibung 
-Das Ziel dieses Proof of Concepts ist es, einen erfolgreichen Upload vom Client zum Server zu ermöglichen. Dabei soll es sich um die Übertragung von Fotos oder Videos handeln.
+### Problem:
+Die Dateiübertragung vom Client zum Server soll ermöglicht werden, sodass Fotos und Videos zuverlässig vom Client hochgeladen und auf dem Server gespeichert werden können.
 
-### Bedingung für Erfolg
+### Stakeholder:
+* Service Nutzer
 
-* Der Client kann eine Datei auswählen und an den Server senden.
-* Der Server empfängt die Datei korrekt und speichert sie ab.
-* (Der Client erhält eine Bestätigung, dass die Datei erfolgreich übertragen wurde.)
+### Scope:
+Das Testen eines der Dateiübertragung zwischen Client und Server. Zudem die Auswahl und das Hochladen von Dateien (Fotos und Videos) von der Client-Seite, Empfang und sichere Speicherung der Dateien auf der Server-Seite und die Bestätigung der erfolgreichen Übertragung an den Client.
 
-### Bedingung für Misserfolg
+### Resources:
+* HTTP-Client
+* HTTP-Server mit erreichbarem Speicherplatz
+* Testdaten
 
-* Der Client kann keine Datei auswählen oder senden.
-* Der Server empfängt die Datei nicht oder kann sie nicht speichern.
-* Der Server empfängt die Datei fehlerhaft oder nur teilweise.
-
-
+### Success Criteria:
+* Der Client kann eine Datei erfolgreich auswählen und an den Server übertragen.
+* Der Server empfängt und speichert die Datei korrekt und vollständig.
+* Der Client erhält eine Bestätigung der erfolgreichen Übertragung.
 
 ## Zip-Ordner vs. Einzeldownloads 
 
