@@ -94,6 +94,8 @@
 <li>Marktrecherche erweitert (Dashboards)</li>
 <li>POCs definiert</li>
 <li>Ablaufdiagramm für Userflow 1</li>
+<li>Wireframes überarbeitet</li>
+<li>POCs in einheitliches Format gebracht</li>
 </td>
 </tr>
 </tbody>
