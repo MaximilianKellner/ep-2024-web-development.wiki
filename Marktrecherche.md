@@ -75,17 +75,17 @@
   </tr>
   <tr>
     <td><a href="https://tailadmin.com/">Tailadmin</a></td>
-    <td></td>
+    <td>Inspiration für das Admin interface</td>
     <td>"Tailwind CSS-based Admin Dashboard Template"</td>
   </tr>
   <tr>
     <td><a href="https://tabler.io/admin-template">Tabler</a></td>
-    <td></td>
+    <td>Inspiration für das Admin interface</td>
     <td>"Web Application UI Kit based on Bootstrap 5"</td>
   </tr>
   <tr>
     <td><a href="https://coreui.io/">CoreUI</a></td>
-    <td></td>
+    <td>Inspiration für das Admin interface</td>
     <td>"UI Components Library &amp; Bootstrap Dashboard"</td>
   </tr>
 </tbody>
