@@ -82,7 +82,7 @@ Das Ziel dieses Proof of Concepts ist es, einen erfolgreichen Upload vom Client 
 ## Mehrere Uploads gleichzeitig
 
 ### Problem:
-   * Ab einer bestimmten Anzahl von Client-Requests pro Zeiteinheit bzw. ab einem bestimmten aufkommenden Datenvolumen kann der Server die übertragenen Datenpakete nicht mehr verarbeiten.
+   * Ab einer bestimmten Anzahl parallel ablaufender Client-Requests pro Zeiteinheit bzw. ab einem bestimmten aufkommenden Datenvolumen kann der Server die übertragenen Datenpakete nicht mehr verarbeiten.
    * Je länger der Upload dauert, desto höher ist auch das Risiko, dass der Upload abgebrochen wird (durch Nutzer, durch Server, Netz-bedingt).
    * Je mehr gleichzeitige Uploads stattfinden, desto höher die Wahrscheinlichkeit, dass die Serverauslastung ihr Maximum erreicht.
    * Je länger der Server eine Nutzeranfrage verarbeitet, desto länger bleiben seine Ressourcen reserviert.
