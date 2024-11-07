@@ -133,79 +133,80 @@ Das Ziel dieses Proof of Concepts ist es, einen erfolgreichen Upload vom Client 
 4. Verbleibende Zeit: 
    - Basierend auf der Uploadgeschwindigkeit kann auch die voraussichtliche verbleibende Zeit bis zum Abschluss des Uploads angezeigt werden. 
 ***
+
 ## Benachrichtigung mit Downloadoption an Service Nutzer senden (E-Mail):
 
 ### Scope:
-    * Implementierung eines HTTP-Servers, der nach Abschluss der Konvertierung den ensprechenden Nutzer per Mail über den Status seines Uploads und der Konvertierung informiert.
+* Implementierung eines HTTP-Servers, der nach Abschluss der Konvertierung den ensprechenden Nutzer per Mail über den Status seines Uploads und der Konvertierung informiert.
 
 ### Resources:
-    * HTTP-Client
-    * HTTP-Server
-    * E-Mail Versanddienst (Mailersend API)
+* HTTP-Client
+* HTTP-Server
+* E-Mail Versanddienst (Mailersend API)
 
 ### Success Criteria:
-    * Die Benachrichtigung über den Status des Konvertierung erreicht das Postfach des Service Nutzers in wenigen Minuten.
-    * Bei fehlgeschlagener Zustellung wird nach einer festgelegten Zeit ein erneuter Sendeversuch unternommen.
-    * Der in der E-Mail enthaltene Link führt zum persönlichen Upload-Bereich des Service Nutzers.
+* Die Benachrichtigung über den Status des Konvertierung erreicht das Postfach des Service Nutzers in wenigen Minuten.
+* Bei fehlgeschlagener Zustellung wird nach einer festgelegten Zeit ein erneuter Sendeversuch unternommen.
+* Der in der E-Mail enthaltene Link führt zum persönlichen Upload-Bereich des Service Nutzers.
 
 
 ## Benachrichtigung mit Downloadoption an Service Nutzer senden (Remote Push Notification)
 
 ### Problem:
-    * Große Uploads können eine längere Zeitdauer in Anspruch nehmen. Im Sinne einer guten UX kann dem Service Nutzer zugemutet werden, auf die Beendigung des Uploads und der Konvertierung zu warten.
-    * Der Nutzer möchte so bald wie möglich über den Zustand seines Uploads informiert werden, unabhängig seines Aufenthaltsorts.
+* Große Uploads können eine längere Zeitdauer in Anspruch nehmen. Im Sinne einer guten UX kann dem Service Nutzer zugemutet werden, auf die Beendigung des Uploads und der Konvertierung zu warten.
+* Der Nutzer möchte so bald wie möglich über den Zustand seines Uploads informiert werden, unabhängig seines Aufenthaltsorts.
 
 ### Stakeholder:
-    * Service Nutzer
-    * Content Manager
+* Service Nutzer
+* Content Manager
 
 ### Scope:
-    * Implementierung eines HTTP-Servers, der nach Abschluss der Konvertierung den ensprechenden Nutzer per Push Notification über den Status seines Uploads und der Konvertierung informiert.
+* Implementierung eines HTTP-Servers, der nach Abschluss der Konvertierung den ensprechenden Nutzer per Push Notification über den Status seines Uploads und der Konvertierung informiert.
 
 ### Resources:
-    * HTTP-Server
-    * Android-Device
-    * iOS-Device
-    * Push Notification Service
+* HTTP-Server
+* Android-Device
+* iOS-Device
+* Push Notification Service
 
 ### Success Criteria:
-    * Die Registrierung und das Empfangen der Push Notifications kann von Devices mit Android OS und iOS geschehen.
-    * Die Benachrichtigung über den Status des Konvertierung erscheint auf dem Device-Screen in wenigen Minuten nach Vollendung der Konvertierung.
-    * Der in der Push Notification enthaltene Link öffnet den Browser, der die Webseite mit dem persönlichen Upload-Bereich des Service Nutzers öffnet.
-    * Der in der Push Notification enthaltene Link (nicht der selbe wie oben) öffnet den Browser, der den Download initiiert (nur letzter Konvertierungsauftrag).
-    * Mehrere Service Nutzer können mit einem Upload assoziiert werden und so gleichzeitig Nachrichten erhalten.
-    * Versenden und Empfangen passiert asynchron und zuverlässig.
+* Die Registrierung und das Empfangen der Push Notifications kann von Devices mit Android OS und iOS geschehen.
+* Die Benachrichtigung über den Status des Konvertierung erscheint auf dem Device-Screen in wenigen Minuten nach Vollendung der Konvertierung.
+* Der in der Push Notification enthaltene Link öffnet den Browser, der die Webseite mit dem persönlichen Upload-Bereich des Service Nutzers öffnet.
+* Der in der Push Notification enthaltene Link (nicht der selbe wie oben) öffnet den Browser, der den Download initiiert (nur letzter Konvertierungsauftrag).
+* Mehrere Service Nutzer können mit einem Upload assoziiert werden und so gleichzeitig Nachrichten erhalten.
+* Versenden und Empfangen passiert asynchron und zuverlässig.
 
 ***
 
 ## Mehrere Uploads gleichzeitig
 
 ### Problem:
-   * Ab einer bestimmten Anzahl von Client-Requests pro Zeiteinheit bzw. ab einem bestimmten aufkommenden Datenvolumen kann der Server die übertragenen Datenpakete nicht mehr verarbeiten.
-   * Je länger der Upload dauert, desto höher ist auch das Risiko, dass der Upload abgebrochen wird (durch Nutzer, durch Server, Netz-bedingt).
-   * Je mehr gleichzeitige Uploads stattfinden, desto höher die Wahrscheinlichkeit, dass die Serverauslastung ihr Maximum erreicht.
-   * Je länger der Server eine Nutzeranfrage verarbeitet, desto länger bleiben seine Ressourcen reserviert.
+* Ab einer bestimmten Anzahl von Client-Requests pro Zeiteinheit bzw. ab einem bestimmten aufkommenden Datenvolumen kann der Server die übertragenen Datenpakete nicht mehr verarbeiten.
+* Je länger der Upload dauert, desto höher ist auch das Risiko, dass der Upload abgebrochen wird (durch Nutzer, durch Server, Netz-bedingt).
+* Je mehr gleichzeitige Uploads stattfinden, desto höher die Wahrscheinlichkeit, dass die Serverauslastung ihr Maximum erreicht.
+* Je länger der Server eine Nutzeranfrage verarbeitet, desto länger bleiben seine Ressourcen reserviert.
 
 ### Stakeholder:
-   * Service Nutzer
-   * Content Manager
+* Service Nutzer
+* Content Manager
 
 ### Scope:
-   * Implementierung eines HTTP-Clients, der einen Web-Server hinsichtlich seiner beschränkten und bestimmbaren Ressourcen (Speicher, CPU, Connection Pool) testet.
-   * Installation einer Umgebung, um die Auslastung des Servers zu überwachen.
+* Implementierung eines HTTP-Clients, der einen Web-Server hinsichtlich seiner beschränkten und bestimmbaren Ressourcen (Speicher, CPU, Connection Pool) testet.
+* Installation einer Umgebung, um die Auslastung des Servers zu überwachen.
 
 ### Resources:
-   * HTTP-Client
-   * HTTP-Server
-   * Monitoring Tools (Wireshark, …)
-   * Load Testing Tools
+* HTTP-Client
+* HTTP-Server
+* Monitoring Tools (Wireshark, …)
+* Load Testing Tools
 
 ### Success Criteria:
-   * Der Server verwirft Client-Anfragen, bei drohender Komplett-Auslastung.
-   * Der Server antwortet mit passendem HTTP-Statuscode (503, 429) und Response-Header (Retry-After).
-   * Der Client zeigt dem Service Nutzer eine passende (Aufklärung über Server-Überlastung) Nachricht an.
-   * Bei einem abgebrochenen Upload wird dem Nutzer eine Option angezeigt, den (Teil-)Upload zu wiederholen.
-   * Bei einem abgebrochenen Upload werden dem Nutzer die (nicht) erfolgreich hochgeladenen Dateien demensprechend markiert angezeigt.
-   * Bei einem wiederholten Upload (Datei liegt serverseitig vor) wird dies dem Nutzer angezeigt.
-   * Wenn die Dateigröße des (Batch-)Uploads das verfügbare Upload-Limit übersteigt, wird dem Nutzer dies unmittelbar angezeigt.
-   * Wenn der Client-Request länger als 10 Sekunden keine Datenpakete sendet, antwortet Server mit Statuscode 408, wird die Verbindung geschlossen und dem Nutzer eine entsprechende Meldung angezeigt → Upload neu starten.
+* Der Server verwirft Client-Anfragen, bei drohender Komplett-Auslastung.
+* Der Server antwortet mit passendem HTTP-Statuscode (503, 429) und Response-Header (Retry-After).
+* Der Client zeigt dem Service Nutzer eine passende (Aufklärung über Server-Überlastung) Nachricht an.
+* Bei einem abgebrochenen Upload wird dem Nutzer eine Option angezeigt, den (Teil-)Upload zu wiederholen.
+* Bei einem abgebrochenen Upload werden dem Nutzer die (nicht) erfolgreich hochgeladenen Dateien demensprechend markiert angezeigt.
+* Bei einem wiederholten Upload (Datei liegt serverseitig vor) wird dies dem Nutzer angezeigt.
+* Wenn die Dateigröße des (Batch-)Uploads das verfügbare Upload-Limit übersteigt, wird dem Nutzer dies unmittelbar angezeigt.
+* Wenn der Client-Request länger als 10 Sekunden keine Datenpakete sendet, antwortet Server mit Statuscode 408, wird die Verbindung geschlossen und dem Nutzer eine entsprechende Meldung angezeigt → Upload neu starten.
