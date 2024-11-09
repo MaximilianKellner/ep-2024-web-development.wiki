@@ -38,8 +38,9 @@
 <td>
 <a href="#tinyjpg">Grafik 2</a>
 Simple Nutzererfahrung
+Darstellung der Erspaarnis
 </td>
-<td>Website, welche es sehr einfach zu ermöglicht</td>
+<td>Website, welche es ermöglicht ohne Input Bilder besser zu komprimieren</td>
 </tr>
 
 <tr>
