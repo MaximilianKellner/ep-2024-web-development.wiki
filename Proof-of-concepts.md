@@ -1,6 +1,6 @@
 
 * [Dateiübertragung Client - -> Server](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts#datei%C3%BCbertragung-vom-client-zum-server)
-* [Konvertierung WebP -> SVG](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#konvertierung-rastergrafik-zu-vektorgrafik-webp---svg)
+* [Konvertierung WebP -> SVG](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/konvertierung-rastergrafik-zu-vektorgrafik-webp---svg)
 * [mehrere Uploads gleichzeitig](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#mehrere-uploads-gleichzeitig)
 * Benachrichtigung an user senden (Publish subscribe?) -> E-Mail, Push Notification
     * [Benachrichtigung mit Downloadoption an Service Nutzer senden (E-Mail)](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#benachrichtigung-mit-downloadoption-an-service-nutzer-senden-e-mail)
