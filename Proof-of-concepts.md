@@ -1,10 +1,12 @@
 
-* Dateiübertragung Client --> Server
-* Konvertierung WebP -> SVG
-* mehrere Uploads gleichzeitig
+* [Dateiübertragung Client - -> Server](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts#datei%C3%BCbertragung-vom-client-zum-server)
+* [Konvertierung WebP -> SVG](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#konvertierung-rastergrafik-zu-vektorgrafik-webp---svg)
+* [mehrere Uploads gleichzeitig](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#mehrere-uploads-gleichzeitig)
 * Benachrichtigung an user senden (Publish subscribe?) -> E-Mail, Push Notification
-* Zip download ? oder einzel download? --> Wie kann man Serverseitig zipen
-* Upload-Fortschritt anzeigen
+    * [Benachrichtigung mit Downloadoption an Service Nutzer senden (E-Mail)](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#benachrichtigung-mit-downloadoption-an-service-nutzer-senden-e-mail)
+    * [Benachrichtigung mit Downloadoption an Service Nutzer senden (Remote Push Notification)](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#benachrichtigung-mit-downloadoption-an-service-nutzer-senden-remote-push-notification)
+* [Zip download ? oder einzel download? --> Wie kann man Serverseitig zipen](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#zip-ordner-vs-einzeldownloads)
+* [Upload-Fortschritt anzeigen](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts/_edit#upload-fortschritt)
 
 
 ***
