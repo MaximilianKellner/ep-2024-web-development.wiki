@@ -2,8 +2,9 @@
 
 ## Inhaltsverzeichnis
 1. [Exposé](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Expos%C3%A9:-Web%E2%80%90Applikation-zum-Komprimieren-von-Bilddateien)
-2. [Markenrecherche](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Marktrecherche)
-3. [POCs](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts)
+2. [Projekttagebuch](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Projekttagebuch)
+3. [Markenrecherche](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Marktrecherche)
+4. [POCs](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts)
 
 ## Ressourcen
 
