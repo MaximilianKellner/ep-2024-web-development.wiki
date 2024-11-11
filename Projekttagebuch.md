@@ -96,6 +96,7 @@
 <li>Ablaufdiagramm für Userflow 1</li>
 <li>Wireframes überarbeitet</li>
 <li>POCs in einheitliches Format gebracht</li>
+<li>Use Case "Datei optimieren" überarbeitet</li>
 </td>
 </tr>
 </tbody>
