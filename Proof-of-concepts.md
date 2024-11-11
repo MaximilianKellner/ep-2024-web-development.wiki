@@ -209,37 +209,3 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
 * Der in der Push Notification enthaltene Link (nicht der selbe wie oben) öffnet den Browser, der den Download initiiert (nur letzter Konvertierungsauftrag).
 * Mehrere Service Nutzer können mit einem Upload assoziiert werden und so gleichzeitig Nachrichten erhalten.
 * Versenden und Empfangen passiert asynchron und zuverlässig.
-
-***
-
-## Mehrere Uploads gleichzeitig
-
-### Problem:
-* Ab einer bestimmten Anzahl von Client-Requests pro Zeiteinheit bzw. ab einem bestimmten aufkommenden Datenvolumen kann der Server die übertragenen Datenpakete nicht mehr verarbeiten.
-* Je länger der Upload dauert, desto höher ist auch das Risiko, dass der Upload abgebrochen wird (durch Nutzer, durch Server, Netz-bedingt).
-* Je mehr gleichzeitige Uploads stattfinden, desto höher die Wahrscheinlichkeit, dass die Serverauslastung ihr Maximum erreicht.
-* Je länger der Server eine Nutzeranfrage verarbeitet, desto länger bleiben seine Ressourcen reserviert.
-
-### Stakeholder:
-* Service Nutzer
-* Content Manager
-
-### Scope:
-* Implementierung eines HTTP-Clients, der einen Web-Server hinsichtlich seiner beschränkten und bestimmbaren Ressourcen (Speicher, CPU, Connection Pool) testet.
-* Installation einer Umgebung, um die Auslastung des Servers zu überwachen.
-
-### Resources:
-* HTTP-Client
-* HTTP-Server
-* Monitoring Tools (Wireshark, …)
-* Load Testing Tools
-
-### Success Criteria:
-* Der Server verwirft Client-Anfragen, bei drohender Komplett-Auslastung.
-* Der Server antwortet mit passendem HTTP-Statuscode (503, 429) und Response-Header (Retry-After).
-* Der Client zeigt dem Service Nutzer eine passende (Aufklärung über Server-Überlastung) Nachricht an.
-* Bei einem abgebrochenen Upload wird dem Nutzer eine Option angezeigt, den (Teil-)Upload zu wiederholen.
-* Bei einem abgebrochenen Upload werden dem Nutzer die (nicht) erfolgreich hochgeladenen Dateien demensprechend markiert angezeigt.
-* Bei einem wiederholten Upload (Datei liegt serverseitig vor) wird dies dem Nutzer angezeigt.
-* Wenn die Dateigröße des (Batch-)Uploads das verfügbare Upload-Limit übersteigt, wird dem Nutzer dies unmittelbar angezeigt.
-* Wenn der Client-Request länger als 10 Sekunden keine Datenpakete sendet, antwortet Server mit Statuscode 408, wird die Verbindung geschlossen und dem Nutzer eine entsprechende Meldung angezeigt → Upload neu starten.
