@@ -6,6 +6,9 @@
 * [Maximilian Elias Kellner](https://github.com/MaximilianKellner)
 * [Oliver Russmann](https://github.com/orussmann)
 * [Yassin El Fraygui](https://github.com/Yasabi04)
+### Bildquellen:
+* <a href="https://de.freepik.com/fotos-kostenlos/schoene-junge-frau-im-heimbuero-von-zu-hause-aus-arbeiten-telearbeitskonzept_11013636.htm#fromView=image_search&page=1&position=0&uuid=a81f63da-8267-4073-8d08-c29d3da8f4d2">Content Manager</a>
+* <a href="https://de.freepik.com/fotos-kostenlos/schoener-junger-mann-im-urlaub_10853278.htm#fromView=image_search_similar&page=1&position=27&uuid=323e013a-1533-4ed2-a680-488d2f604b4c">Service Nutzer</a>
 
 ## Problemstellung
 Während des gesamten Lebenszyklus einer Website werden Inhalte meist regelmäßig aktualisiert und erweitert. Insbesondere bei Medien wie Fotos und Videos treten dabei oft technische Herausforderungen auf. Service Nutzern fehlt es häufig an den notwendigen Kenntnissen, um Dateien in die passenden Formate, Auflösungen oder Dateigrößen zu konvertieren. Werden diese nicht optimierten Inhalte in das Content-Management-System (CMS) hochgeladen, kann dies zu einer Verlangsamung des CMS führen oder den Speicherplatz erheblich beanspruchen. Einige CMS lehnen solche Dateien zudem ab, da sie die Gestaltung beeinträchtigen, die Performance der Website negativ beeinflussen oder aufgrund inkompatibler Formate unzureichend oder gar nicht dargestellt werden können.
