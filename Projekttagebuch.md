@@ -99,5 +99,17 @@
 <li>Use Case "Datei optimieren" überarbeitet</li>
 </td>
 </tr>
+  <tr>
+    <td>11.11.24 - 17.11.24</td>
+    <td>
+      <ul>
+       <li>POCs überarbeitet und erweitert um Description, Fail Criteria und Fallbacks:</li>
+        <ul>
+          <li>Mehrere Uploads gleichzeitig</li>
+          <li>Benachrichtigung mit Downloadoption an Service Nutzer senden <br>(E-Mail, Remote Push Notification)</li>
+        </ul>
+      </ul>
+    </td>
+  </tr>
 </tbody>
 </table>
