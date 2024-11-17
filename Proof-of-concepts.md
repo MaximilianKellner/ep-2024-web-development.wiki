@@ -261,7 +261,7 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
 <br>-> Auf Android und iOS.
 <br>-> Alle mit dem Link assozierten Service Nutzer und beim Push-Notification Service registrierten Service Nutzer erhalten die Notification.
 * Der in der Push Notification enthaltene Link öffnet die Website mit dem Download-Bereich der Service Nutzers.
-* Der in der Push Notification enthaltene Link (nicht der selbe wie oben) inittiert den Download (Dateie aus dem letzten Konvertierungsauftrag).
+* Der in der Push Notification enthaltene Link (nicht der selbe wie oben) initiiert den Download (Dateie aus dem letzten Konvertierungsauftrag).
 
 ### Fail Criteria:
 * Der Service Nutzer hat nicht den notwendigen Notification-Service Permissions zugestimmt.
