@@ -183,7 +183,7 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
 ## Benachrichtigung mit Downloadoption an Service Nutzer senden (E-Mail):
 
 ### Problem:
-* Große Uploads können eine längere Zeitdauer in Anspruch nehmen. Im Sinne einer guten UX kann dem Service Nutzer zugemutet werden, auf die Beendigung des Uploads und der Konvertierung zu warten
+* Große Uploads können eine längere Zeitdauer in Anspruch nehmen. Im Sinne einer guten UX kann dem Service Nutzer nihzugemutet werden, auf die Beendigung des Uploads und der Konvertierung zu warten
 * Dafür möchte der Service Nutzer den Download der konvertierten Dateien auf einen späteren Zeitpunkt verlegen.
 * Der Service Nutzer möchte die konvertierten Dateien von einem anderen Gerät aus öffnen (über E-Mail Client)
 ### Stakeholder:
@@ -203,7 +203,7 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
  <br>->E-Mail an Service Nutzer abschicken, wenn die Convertierung fertig.
 * Der Server antwortet mit Statuscode 200.
 * Der Server wartet, bis die Konvertierung der Dateien fertig ist.
-* Der Server erstellt eine Nachricht, die den Link enthält, über den die konvertierten Dateien zugänglich sind.
+* Der Server erstellt eine Nachricht, die den Link enthält, der zum Download-bereich des Service Nutzers führt.
 * Der Server verschickt die Nachricht über einen SMTP-Service an die E-Mail Adresse des Service Nutzers.
 
 ### Success Criteria:
@@ -229,7 +229,7 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
 ## Benachrichtigung mit Downloadoption an Service Nutzer senden (Remote Push Notification)
 
 ### Problem:
-* Große Uploads können eine längere Zeitdauer in Anspruch nehmen. Im Sinne einer guten UX kann dem Service Nutzer zugemutet werden, auf die Beendigung des Uploads und der Konvertierung zu warten.
+* Große Uploads können eine längere Zeitdauer in Anspruch nehmen. Im Sinne einer guten UX kann dem Service Nutzer nicht zugemutet werden, auf die Beendigung des Uploads und der Konvertierung zu warten.
 * Der Nutzer möchte so bald wie möglich über den Zustand seines Uploads informiert werden, unabhängig seines Aufenthaltsorts.
 
 ### Stakeholder:
@@ -240,15 +240,36 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
 * Implementierung eines HTTP-Servers, der nach Abschluss der Konvertierung den ensprechenden Nutzer per Push Notification über den Status seines Uploads und der Konvertierung informiert.
 
 ### Resources:
+* HTTP-Client (Postman)
 * HTTP-Server
 * Android-Device
 * iOS-Device
 * Push Notification Service
 
+### Description:
+* Der Client schickt einen POST request an den Server:
+<br>->E-Mail an Service Nutzer abschicken, wenn die Convertierung fertig.
+* Der Server antwortet mit Statuscode 200.
+* Der Server wartet, bis die Konvertierung der Dateien fertig ist.
+* Der Server erstellt eine Nachricht, die den Link enthält, über den die konvertierten Dateien zugänglich sind.
+* Der Server verschickt die Nachricht über einen Push-Notication-Service an das Device des Service Nutzers.
+* Der Client checkt, ob die notwendigen Berechtigungen erteilt wurden (wenn nein, Berechtigungen abfragen).
+* Über einen Button-Click in der Push-Notification öffnet sich der Browser und zeigt den Download-Bereich des Service Nutzers an.
+
 ### Success Criteria:
-* Das Empfangen der Push Notifications kann von Devices mit Android OS und iOS geschehen.
-* Die Benachrichtigung über den Status des Konvertierung erscheint auf dem Device-Screen in wenigen Minuten nach Vollendung der Konvertierung.
-* Der in der Push Notification enthaltene Link öffnet den Browser, der die Webseite mit dem persönlichen Upload-Bereich des Service Nutzers öffnet.
-* Der in der Push Notification enthaltene Link (nicht der selbe wie oben) öffnet den Browser, der den Download initiiert (nur letzter Konvertierungsauftrag).
-* Mehrere Service Nutzer können mit einem Upload assoziiert werden und so gleichzeitig Nachrichten erhalten.
-* Versenden und Empfangen passiert asynchron und zuverlässig.
+* Die Benachrichtigung über den Status der Konvertierung (Fail, Success) erscheint auf dem Device-Screen in X Millisekunden nach Vollendung der Konvertierung:
+<br>-> Auf Android und iOS.
+<br>-> Alle mit dem Link assozierten Service Nutzer und beim Push-Notification Service registrierten Service Nutzer erhalten die Notification.
+* Der in der Push Notification enthaltene Link öffnet die Website mit dem Download-Bereich der Service Nutzers.
+* Der in der Push Notification enthaltene Link (nicht der selbe wie oben) inittiert den Download (Dateie aus dem letzten Konvertierungsauftrag).
+
+### Fail Criteria:
+* Der Service Nutzer hat nicht den notwendigen Notification-Service Permissions zugestimmt.
+* Der Browser unterstützt den Service Worker nicht.
+
+### Fallbacks:
+* Client hat nicht die nötigen Permissions gesetzt:
+<br>-> Service Nutzer darüber informieren, dass er die Permissions setzten muss.
+* Push-Notification-Service wird ganz oder teilweise nicht untersützt:
+<br>-> Service Nutzer darüber informieren, einen unterstüzten Browser zu verwenden.
+<br>-> Content Manager benachrichtigen.
