@@ -50,14 +50,14 @@
 <li>Wireframes erstellt</li>
 <li>Stakeholder Bezeichnungen pr&auml;zisiert</li>
 <li>Viel genutzte Medienformate recherchiert</li>
-  <li>
-  <p>POCs erstellt:</p>
-    <ul>
-    <li>Dateiübertragung Client --> Server</li>
-    <li>Konvertierung SVG -> WebP</li>
-    <li>mehrere Uploads gleichzeitig</li>
-  </ul>
-  </li>
+<li>
+<p>POCs erstellt:</p>
+<ul>
+<li>Datei&uuml;bertragung Client --&gt; Server</li>
+<li>Konvertierung SVG -&gt; WebP</li>
+<li>mehrere Uploads gleichzeitig</li>
+</ul>
+</li>
 </ul>
 </td>
 </tr>
@@ -66,50 +66,55 @@
 <td>
 <ul>
 <li>Angepasst: Konvertierung WebP -&gt; SVG</li>
-  <li>Neue Persona zu angepasstem POC</li>
-  <li>
-    <p>
-      Neue mögliche POCs ergänzt:
-    </p>
-  </li>
-    <ul>
-      <li>
-        Benachrichtigung an user senden (E-Mail, Push Notification)
-      </li>
-      <li>
-        Zip-/ Einzel-Download
-      </li>
-      <li>
-        Upload-Fortschritt anzeigen
-      </li>
-    </ul>
-  </li>
-  <li>Persona überarbeitet:</li>
-  <ul>
-    <li>Fotos ergänzt</li>
-    <li>Needs und goals voneinander getrennt</li>
-    <li>Charaktereigenschaften ergänzt</li>
-    <li>Nutzung von Medien und Technik ergänzt</li>
+<li>Neue Persona zu angepasstem POC</li>
+<li>
+<p>Neue m&ouml;gliche POCs erg&auml;nzt:</p>
+</li>
+<ul>
+<li>Benachrichtigung an user senden (E-Mail, Push Notification)</li>
+<li>Zip-/ Einzel-Download</li>
+<li>Upload-Fortschritt anzeigen</li>
+</ul>
+<li>Persona &uuml;berarbeitet:</li>
+<ul>
+<li>Fotos erg&auml;nzt</li>
+<li>Needs und goals voneinander getrennt</li>
+<li>Charaktereigenschaften erg&auml;nzt</li>
+<li>Nutzung von Medien und Technik erg&auml;nzt</li>
 </ul>
 <li>Marktrecherche erweitert (Dashboards)</li>
 <li>POCs definiert</li>
-<li>Ablaufdiagramm für Userflow 1</li>
-<li>Wireframes überarbeitet</li>
+<li>Ablaufdiagramm f&uuml;r Userflow 1</li>
+<li>Wireframes &uuml;berarbeitet</li>
 <li>POCs in einheitliches Format gebracht</li>
-<li>Use Case "Datei optimieren" überarbeitet</li>
+<li>Use Case "Datei optimieren" &uuml;berarbeitet</li>
+</ul>
 </td>
 </tr>
-  <tr>
-    <td>11.11.24 - 17.11.24</td>
-    <td>
-      <ul>
-       <li>POCs überarbeitet und erweitert um Description, Fail Criteria und Fallbacks:</li>
-        <ul>
-          <li>Mehrere Uploads gleichzeitig</li>
-          <li>Benachrichtigung mit Downloadoption an Service Nutzer senden <br>(E-Mail, Remote Push Notification)</li>
-        </ul>
-      </ul>
-    </td>
-  </tr>
+<tr>
+<td>11.11.24 - 17.11.24</td>
+<td>
+<ul>
+<li>POCs &uuml;berarbeitet und erweitert um Description, Fail Criteria und Fallbacks:</li>
+<ul>
+<li>Mehrere Uploads gleichzeitig</li>
+<li>Benachrichtigung mit Downloadoption an Service Nutzer senden <br />(E-Mail, Remote Push Notification)</li>
+</ul>
+</ul>
+</td>
+</tr>
+<tr>
+<td>18.11.24 - 24.11.24</td>
+<td>
+<ul>
+<li>Architectural Decision Records:</li>
+<ul>
+  <li>Mehr Ordnung geschaffen im Figma Board (mit Zeitstrahl)</li>
+<li>M&ouml;gliche ADRs ermittelt (<a href="https://www.figma.com/board/Lya99vssDGLZr3e9G18EFM/Ep-2024-Entwicklungsprojekt-Web-Development?node-id=0-1&t=rX6fZAFS69NxU99C-1">Figma Board</a>)</li>
+<li>Scrum eingeführt (mittels Github Projects)</li>
+</ul>
+</ul>
+</td>
+</tr>
 </tbody>
 </table>
