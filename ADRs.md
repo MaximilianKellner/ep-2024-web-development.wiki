@@ -58,3 +58,13 @@ Wir haben uns für Docker als Containerisierungstechnologie entschieden.
 ### Risiken
 - Abhängigkeit von Docker Hub
 - Mögliche Lizenzänderungen durch Docker
+
+
+***
+
+# ADR: Konvertierungstechnologie
+
+##Kontext
+Für unser Projekt benötogen wir eine Konvertierungslösung, die:
+- Bilder zuverlässig komprimieren und anpassen kann
+- die Qualitätssicherung gewährleistet (Datenintegrität)
