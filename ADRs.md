@@ -149,8 +149,6 @@ Wir haben uns für Deno entschieden.
 
     - Good:
         - Viele built-in Modulte und Features
-    - Neutral:
-        - 
     - Bad:
         - Großer Overhead
         - Steile Lernkurve
