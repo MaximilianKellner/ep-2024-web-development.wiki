@@ -87,7 +87,7 @@ Für unser Projekt benötogen wir eine Konvertierungslösung, die:
 
 > * Eines der schnellsten Node.js Framweorks für Bildverarbeitung
 > * Deutlich schneller als Alternativen wie ImageMagick oder GraphicsMagick
-> * S
+> * Speicherung in kleinen Streams (Bild wird nicht in den RAM geladen, sondern in kleinen Teilen verabredet)
 
 
 
@@ -149,6 +149,8 @@ Wir haben uns für Deno entschieden.
 
     - Good:
         - Viele built-in Modulte und Features
+    - Neutral:
+        - 
     - Bad:
         - Großer Overhead
         - Steile Lernkurve
