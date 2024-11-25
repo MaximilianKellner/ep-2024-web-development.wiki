@@ -68,14 +68,6 @@ Wir haben uns für Docker als Containerisierungstechnologie entschieden.
 Für unser Projekt benötogen wir eine Konvertierungslösung, die:
 - Bilder zuverlässig komprimieren und anpassen kann
 - die Qualitätssicherung gewährleistet (Datenintegrität)
-
-
-# ADR: Konvertierungstechnologie
-
-##Kontext
-Für unser Projekt benötogen wir eine Konvertierungslösung, die:
-- Bilder zuverlässig komprimieren und anpassen kann
-- die Qualitätssicherung gewährleistet (Datenintegrität)
 - die Lauffähigkeit unserer Anwendung gewährleistet (-> Effizienz)
 
 ## Entscheidung
@@ -87,9 +79,27 @@ Für unser Projekt benötogen wir eine Konvertierungslösung, die:
 
 > * Eines der schnellsten Node.js Framweorks für Bildverarbeitung
 > * Deutlich schneller als Alternativen wie ImageMagick oder GraphicsMagick
-> * Speicherung in kleinen Streams (Bild wird nicht in den RAM geladen, sondern in kleinen Teilen verabredet)
+> * Speicherung in kleinen Streams (Bild wird nicht in den RAM geladen, sondern in kleinen Teilen verarbeitet)
 
+2. Jimp
 
+> * Reine JS-Implementierung
+> * Keine nativen Abhängigkeiten
+> * Deutlich langsamer als Sharp.js
+> * Hoher Speicher- und Ressourcenverbrauch
+
+3. GraphicsMagick/ImageMagick für Node.js
+
+> * Sehr umfangreiche Funktionen (z.B. Bildmanipulation mit Effekten)
+> * Benötigt externe Installation von GraphicsMagick
+> * Langsamer als Sharp.js
+
+4. Canvas
+
+> * Volle Kontrolle über Bildmanipulation
+> * Browser-ähnliche Nachteile bei API-Einbindung
+> * Komplexe mplementierung
+> * Weniger optimiert für Bildverarbeitung
 
 # ADR: Backend
 
