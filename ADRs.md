@@ -1,5 +1,8 @@
 # ADR: Auswahl von Docker als Containerisierungstechnologie
 
+## Status
+
+--- Steht noch aus ---
 ## Kontext
 Für unser Projekt benötigen wir eine Containerisierungslösung, um:
 - Konsistente Entwicklungsumgebungen sicherzustellen
