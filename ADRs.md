@@ -15,9 +15,9 @@ Wir haben uns für Docker als Containerisierungstechnologie entschieden.
 ### Ausschlaggebende Faktoren
 
 #### Vorhandene Expertise
-- Das Team verfügt bereits über grundlegende Docker-Kenntnisse
+- Wir verfügen bereits über grundlegende Docker-Kenntnisse
 - Mehrere Teammitglieder haben Docker in früheren Projekten eingesetzt
-- Die Lernkurve für neue Teammitglieder wird als moderat eingeschätzt
+- Einfache Einarbeitung
 
 #### Technische Vorteile
 - Große, aktive Community mit umfangreicher Dokumentation
