@@ -91,7 +91,7 @@ Für unser Projekt benötogen wir eine Konvertierungslösung, die:
 
 
 
-# ADR: Backend Runtime
+# ADR: Backend
 
 ## Kontext:
 
@@ -104,7 +104,7 @@ Wir haben uns für Deno entschieden.
 
 ## Begründung
 
-- Deno:
+- Deno (Laufzeitumgebung):
     - Good:
         - Build-In Testing, HTTP-Server, Formatter (analog zu Prettier), Lint
         - Große Standard-Library
@@ -132,6 +132,7 @@ Wir haben uns für Deno entschieden.
         - Wenige built-in features
 
 - Bun (Laufzeitumgebung):
+
     - Good:
         - Support von npm
         - Kompatibel zu Node.js APIs
@@ -143,3 +144,52 @@ Wir haben uns für Deno entschieden.
         - “Schneller” als Node.js und Deno (queries per second)
     - Bad:
         - Relativ neu und “unreif”
+
+- Nest.js (Framework):
+
+    - Good:
+        - Viele built-in Modulte und Features
+    - Neutral:
+        - 
+    - Bad:
+        - Großer Overhead
+        - Steile Lernkurve
+        - Architektur angelehnt an Angular
+
+- Next.js (Framework):
+
+    - Good:
+        - Minimalistisch (z.B. keine eingebaute DB)
+    - Neutral:
+        - Fullstack Framework
+        - Generiert React Views
+    - Bad
+        - Steile Lernkurve (wegen React)
+        - Dynamic Typing file upload
+        
+- Express.js (Framework):
+
+    - Good:
+        - Easy to learn
+        - Routing Management
+        - Middleware libs
+        - RESTful ready
+    - Neutral:
+        - Templating
+        - Basiert auf Node.js
+    - Bad:
+
+- Spring Boot (Framework):
+
+    - Good:
+        - Leichtes Einbinden von Dependencies und Modulen (Initializr)
+        - Embedded Server (Tomcat)
+        - Kotlin/ Java (Static Typing)
+        - MVC
+    - Neutral:
+        - Generiert HTML mittels Templates
+        - convention > configuration
+        - Support von Docker
+        - Built-in Auth, Testing, ..
+        - “Reifes” Framework
+    - Bad:
