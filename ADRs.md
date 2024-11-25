@@ -16,7 +16,7 @@ Wir haben uns für Docker als Containerisierungstechnologie entschieden.
 
 #### Vorhandene Expertise
 - Wir verfügen bereits über grundlegende Docker-Kenntnisse
-- Mehrere Teammitglieder haben Docker in früheren Projekten eingesetzt
+- Wir haben Docker in früheren Projekten eingesetzt
 - Einfache Einarbeitung
 
 #### Technische Vorteile
