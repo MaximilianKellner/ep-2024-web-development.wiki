@@ -64,7 +64,7 @@ Wir haben uns für Docker als Containerisierungstechnologie entschieden.
 
 # ADR: Konvertierungstechnologie
 
-##Kontext
+## Kontext
 Für unser Projekt benötogen wir eine Konvertierungslösung, die:
 - Bilder zuverlässig komprimieren und anpassen kann
 - die Qualitätssicherung gewährleistet (Datenintegrität)
