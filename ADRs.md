@@ -70,6 +70,27 @@ Für unser Projekt benötogen wir eine Konvertierungslösung, die:
 - die Qualitätssicherung gewährleistet (Datenintegrität)
 
 
+# ADR: Konvertierungstechnologie
+
+##Kontext
+Für unser Projekt benötogen wir eine Konvertierungslösung, die:
+- Bilder zuverlässig komprimieren und anpassen kann
+- die Qualitätssicherung gewährleistet (Datenintegrität)
+- die Lauffähigkeit unserer Anwendung gewährleistet (-> Effizienz)
+
+## Entscheidung
+--- Steht noch aus ---
+
+## Mögliche Optionen
+
+1. Sharp.js
+
+> * Eines der schnellsten Node.js Framweorks für Bildverarbeitung
+> * Deutlich schneller als Alternativen wie ImageMagick oder GraphicsMagick
+> * S
+
+
+
 # ADR: Backend Runtime
 
 ## Kontext:
