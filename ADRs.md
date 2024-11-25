@@ -57,8 +57,4 @@ Wir haben uns für Docker als Containerisierungstechnologie entschieden.
 
 ### Risiken
 - Abhängigkeit von Docker Hub
-- Mögliche Lizenzänderungen durch Docker Inc.
-
-## Related Decisions
-- Noch ausstehend: Wahl der Container-Orchestrierung
-- Noch ausstehend: CI/CD-Pipeline-Konfiguration
+- Mögliche Lizenzänderungen durch Docker
