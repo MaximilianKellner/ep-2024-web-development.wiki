@@ -68,3 +68,57 @@ Wir haben uns für Docker als Containerisierungstechnologie entschieden.
 Für unser Projekt benötogen wir eine Konvertierungslösung, die:
 - Bilder zuverlässig komprimieren und anpassen kann
 - die Qualitätssicherung gewährleistet (Datenintegrität)
+
+
+# ADR: Backend Runtime
+
+## Kontext:
+
+Wir benötigen eine Laufzeitumgebung, um:
+- JS Server-seitig ausführen zu können
+
+## Entscheidung:
+
+Wir haben uns für Deno entschieden.
+
+## Begründung
+
+- Deno:
+    - Good:
+        - Build-In Testing, HTTP-Server, Formatter (analog zu Prettier), Lint
+        - Große Standard-Library
+        - Support von npm
+        - confifuration > convention → lightweight, adaptive
+
+    - Neutral:
+        - Ressourcenschonender als Node.js
+        - Support von Next.js, React.js, Vue.js
+        - Support von TS (static typing)
+        - API-Abstraktionen wie auf Client-Seite
+        - Security first approach
+
+## Alternativen
+
+- Node.js (Laufzeitumgebung):
+    - Good:
+        - Großes Ökosystem (npm)
+        - Support von JS
+    - Neutral:
+        - Große, aktive Community
+        - Stabilität durch LTS
+        - confifuration > convention → lightweight, adaptive
+    - Bad:
+        - Wenige built-in features
+
+- Bun (Laufzeitumgebung):
+    - Good:
+        - Support von npm
+        - Kompatibel zu Node.js APIs
+        - confifuration > convention → lightweight, adaptive
+    - Neutral:
+        - Ressourcenschonender als Node.js
+        - Große Standard-Library (HTTP-Server, Web-Socket)
+        - Support von TS
+        - “Schneller” als Node.js und Deno (queries per second)
+    - Bad:
+        - Relativ neu und “unreif”
