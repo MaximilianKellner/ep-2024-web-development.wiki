@@ -116,5 +116,21 @@
 </ul>
 </td>
 </tr>
+
+<tr>
+<td>25.11.24 - 01.12.24</td>
+<td>
+<ul>
+<li>Architectural Decision Records  bearbeiten</li>
+<li>POCs bearbeitet</li>
+<ul> 
+<li>Dateiübertragung Client --> Server  </li>
+<li>Bildoptimierung mit sharp.js</li>
+<li>Push Benachrichtigungen im Browser</li>
+</ul>
+
+</ul>
+</td>
+</tr>
 </tbody>
 </table>
