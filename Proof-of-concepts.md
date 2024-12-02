@@ -50,6 +50,17 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
 ### Success Criteria:
 * Der Server verarbeitet die Datei und konvertiert sie erfolgreich in das SVG-Format.
 
+### Fail Criteria
+* Komplexe Bildstruktur (viele Farbeabstufungen bei realitätsnahen Bildern)
+* Verlust von Dateiinformationen (Bilddetails/Daten können bei Konvertierung verloren gehen)
+* Technische Grenze (nicht alle Bildeffekte sind in SVG darstellbar)
+
+### Fallbacks
+* PNG als Standardalternative
+* JPEG für realitätsnahe Bilder (geringster Verlust von Daten)
+* Placeholder-Grafiken bereitstellen
+* Server-seitiges Rendering von Alternativen (Parallele Generierung von SVG (gewünscht von Kunden) und PNG-Fallback)
+
 ***
 
 
@@ -127,7 +138,7 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
    * Load Testing Tools
 
 ### Description:
-   * Der Client schickt POST request mit Dateien an Server
+   * Der Client schickt POST-Request mit Dateien an Server
    * Der Server empfängt alle Dateien vollständig und schickt dann einen Response mit Statuscode 200.
 
 ### Success Criteria:
