@@ -65,40 +65,36 @@ Die Transformation zwischen Raster- und Vektorgrafiken kann Probleme verursachen
 
 
 ## Zip-Ordner vs. Einzeldownloads 
-  
 
-### Zip-Ordner 
+### Problem
+Unterschiedliche Downloadstrategien für Dateipakete können Nutzererfahrung und Systemperformance beeinflussen. ZIP-Ordner bieten Kompression und gebündelte Bereitstellung, Einzeldownloads ermöglichen selektive Auswahl.
 
-#### Vorteile: 
+### Scope
 
-- Geringere Serverbelastung, da nur eine Datei gesendet wird 
+* Analyse und Vergleich von ZIP-Archivierung versus Einzeldownload-Mechanismus
+* Untersuchung von Performance, Benutzerfreundlichkeit und Systembelastung
 
-- Einfachere Verwaltung und Organisation der Dateien auf Server-Seite 
+### Ressources
 
-- Schnellerer Download für den Endnutzer, da nur eine Datei heruntergeladen werden muss 
+* Webserver mit Download-Infrastruktur
+* Testdatensätze verschiedener Größen und Formate
+* Performance-Monitoring-Tools
+* Lasttest-Umgebung
 
+### Success Criteria
 
-#### Nachteile: 
+* Erfolgreiche Implementierung beider Downloadmethoden
+* Messung von:
+> * Downloadgeschwindigkeit
+> * Serverbelastung
+> * Speichereffizienz
+> * Usability
 
-- Höhere Latenz für den Endnutzer, da der komplette Zip-Ordner erst heruntergeladen werden muss, bevor die Dateien verwendet werden können 
+### Fail Criteria 
 
-- Zusätzlicher Aufwand, um den Zip-Ordner auf dem Endgerät zu entpacken 
- 
-
-### Einzeldownloads 
-
-#### Vorteile: 
-
-- Niedrigere Latenz für den Endnutzer, da Dateien sofort verwendet werden können 
-
-- Einfachere Handhabung auf Endgeräten, da keine Entpackvorgänge nötig sind 
-
-
-#### Nachteile: 
-
-- Höhere Serverbelastung, da jede Datei einzeln gesendet werden muss 
-
-- Komplexere Verwaltung und Organisation der Dateien auf Server-Seite 
+* Übermäßige Serverressourcennutzung
+* Fehlerhafte Archivierungsprozesse
+* Datenverlust während Komprimierung
 
  
 ### Optimale Server-seitige Bildkomprimierung 
