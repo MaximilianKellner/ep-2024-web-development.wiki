@@ -128,9 +128,19 @@
 <li>Bildoptimierung mit sharp.js</li>
 <li>Push Benachrichtigungen im Browser</li>
 </ul>
-
 </ul>
 </td>
 </tr>
+  <tr>
+    <td>02.12.24 - 08.12.24</td>
+    <td>
+      <ul>
+        <li>ADRs bearbeitet:</li>
+        <ul>
+          <li>Remote Push Notification korrigiert und präzisiert --> Primär: Web Push</li>
+        </ul>
+      </ul>
+    </td>
+  </tr>
 </tbody>
 </table>
