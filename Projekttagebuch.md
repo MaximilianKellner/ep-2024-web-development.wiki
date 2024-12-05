@@ -140,6 +140,10 @@
           <li>Remote Push Notification korrigiert und präzisiert --> Primär: Web Push</li>
         </ul>
       </ul>
+        <ul>
+          <li>Design-entwicklung</li>
+          <li>Logo-entwicklung</li>
+        </ul>
     </td>
   </tr>
 </tbody>
