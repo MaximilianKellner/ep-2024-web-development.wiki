@@ -139,8 +139,9 @@
         <ul>
           <li>Remote Push Notification korrigiert und präzisiert --> Primär: Web Push</li>
         </ul>
-          <li>Design-entwicklung</li>
-          <li>Logo-entwicklung</li>
+          <li>Design-Entwicklung</li>
+<li>Fallbeispiel Konvertierung von WebP zu SVG</li>
+          <li>Logo-Entwicklung</li>
     </ul>
     </td>
   </tr>
