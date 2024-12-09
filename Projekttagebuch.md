@@ -109,41 +109,46 @@
 <ul>
 <li>Architectural Decision Records:</li>
 <ul>
-  <li>Mehr Ordnung geschaffen im Figma Board (mit Zeitstrahl)</li>
-<li>M&ouml;gliche ADRs ermittelt (<a href="https://www.figma.com/board/Lya99vssDGLZr3e9G18EFM/Ep-2024-Entwicklungsprojekt-Web-Development?node-id=0-1&t=rX6fZAFS69NxU99C-1">Figma Board</a>)</li>
-<li>Scrum eingeführt (mittels Github Projects)</li>
+<li>Mehr Ordnung geschaffen im Figma Board (mit Zeitstrahl)</li>
+<li>M&ouml;gliche ADRs ermittelt (<a href="https://www.figma.com/board/Lya99vssDGLZr3e9G18EFM/Ep-2024-Entwicklungsprojekt-Web-Development?node-id=0-1&amp;t=rX6fZAFS69NxU99C-1">Figma Board</a>)</li>
+<li>Scrum eingef&uuml;hrt (mittels Github Projects)</li>
 </ul>
 </ul>
 </td>
 </tr>
-
 <tr>
 <td>25.11.24 - 01.12.24</td>
 <td>
 <ul>
-<li>Architectural Decision Records  bearbeiten</li>
+<li>Architectural Decision Records bearbeiten</li>
 <li>POCs bearbeitet</li>
-<ul> 
-<li>Dateiübertragung Client --> Server  </li>
+<ul>
+<li>Datei&uuml;bertragung Client --&gt; Server</li>
 <li>Bildoptimierung mit sharp.js</li>
 <li>Push Benachrichtigungen im Browser</li>
 </ul>
 </ul>
 </td>
 </tr>
-  <tr>
-    <td>02.12.24 - 08.12.24</td>
-    <td>
-      <ul>
-        <li>ADRs bearbeitet:</li>
-        <ul>
-          <li>Remote Push Notification korrigiert und präzisiert --> Primär: Web Push</li>
-        </ul>
-          <li>Design-Entwicklung</li>
+<tr>
+<td>02.12.24 - 08.12.24</td>
+<td>
+<ul>
+<li>ADRs bearbeitet:</li>
+<ul>
+<li>Remote Push Notification korrigiert, pr&auml;zisiert und implementiert --&gt; Prim&auml;r: Web Push</li>
+<li>Web-Framework --&gt; verfasst und implementiert</li>
+<li>Backend Runtime/ Framework --&gt; verfasst und implementiert</li>
+</ul>
+<li>Design-Entwicklung</li>
 <li>Fallbeispiel Konvertierung von WebP zu SVG</li>
-          <li>Logo-Entwicklung</li>
-    </ul>
-    </td>
+<li>Logo-Entwicklung</li>
+</ul>
+</td>
+</tr>
+  <tr>
+    <td>09.12.24 - 15.12.24</td>
+    <td></td>
   </tr>
 </tbody>
 </table>
