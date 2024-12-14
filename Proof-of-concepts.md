@@ -190,7 +190,7 @@ Unterschiedliche Downloadstrategien für Dateipakete können Nutzererfahrung und
 ## Benachrichtigung mit Downloadoption an Service Nutzer senden (E-Mail):
 
 ### Problem:
-* Große Uploads können eine längere Zeitdauer in Anspruch nehmen. Im Sinne einer guten UX kann dem Service Nutzer nihzugemutet werden, auf die Beendigung des Uploads und der Konvertierung zu warten
+* Große Uploads können eine längere Zeitdauer in Anspruch nehmen. Im Sinne einer guten UX kann dem Service Nutzer nicht zugemutet werden, auf die Beendigung des Uploads und der Konvertierung zu warten
 * Dafür möchte der Service Nutzer den Download der konvertierten Dateien auf einen späteren Zeitpunkt verlegen.
 * Der Service Nutzer möchte die konvertierten Dateien von einem anderen Gerät aus öffnen (über E-Mail Client)
 ### Stakeholder:
