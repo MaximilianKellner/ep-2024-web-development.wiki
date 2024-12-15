@@ -148,7 +148,16 @@
 </tr>
   <tr>
     <td>09.12.24 - 15.12.24</td>
-    <td></td>
+<td>
+<ul>
+<li>Arbeit am Design</li>
+<li>ADRs erstellt:</li>
+<ul>
+<li>E-Mail Notification</li>
+<li>File Download</li>
+</ul>
+</ul>
+</td>
   </tr>
 </tbody>
 </table>
