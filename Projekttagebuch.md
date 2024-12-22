@@ -146,8 +146,8 @@
 </ul>
 </td>
 </tr>
-  <tr>
-    <td>09.12.24 - 15.12.24</td>
+<tr>
+<td>09.12.24 - 15.12.24</td>
 <td>
 <ul>
 <li>Arbeit am Design</li>
@@ -162,6 +162,19 @@
 </ul>
 </ul>
 </td>
-  </tr>
+</tr>
+<tr>
+<td>16.12.24 - 22.12.24</td>
+<td>
+<ul>
+<li>ADR "File Transfer with Indication" erstellt</li>
+<li>POC "Progress Indication" erstellt</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>23.12.24 - 29.12.24</td>
+<td></td>
+</tr>
 </tbody>
 </table>
