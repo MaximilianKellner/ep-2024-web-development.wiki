@@ -174,7 +174,11 @@
 </tr>
 <tr>
 <td>23.12.24 - 29.12.24</td>
-<td></td>
+<td>
+<ul>
+<li>ADR "E-Mail Notification" überarbeitet und ergänzt</li>
+</ul>
+</td>
 </tr>
 </tbody>
 </table>
