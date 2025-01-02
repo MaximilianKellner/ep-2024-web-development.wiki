@@ -188,6 +188,7 @@
 <ul>
 <li>Arbeit am Prototyp</li>
 <li>Neues Figma Design in den Prototypen eingefügt.</li>
+<li>POC "Progress Indication" implementiert</li>
 </ul>
 </td>
 </tr>
