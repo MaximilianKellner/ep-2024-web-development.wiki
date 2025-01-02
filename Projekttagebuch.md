@@ -177,6 +177,17 @@
 <td>
 <ul>
 <li>ADR "E-Mail Notification" überarbeitet und ergänzt</li>
+<li>Am neuen Figma Design arbeiten</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>30.12.24 - 05.01.25</td>
+<td>
+<ul>
+<li>Arbeit am Prototyp</li>
+<li>Neues Figma Design in den Prototypen eingefügt.</li>
 </ul>
 </td>
 </tr>
