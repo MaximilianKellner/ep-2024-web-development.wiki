@@ -189,6 +189,7 @@
 <li>Arbeit am Prototyp</li>
 <li>Neues Figma Design in den Prototypen eingefügt.</li>
 <li>POC "Progress Indication" implementiert</li>
+<li>Kundenanfragen werden aus JSON gelesen und können auf sharp.js angewendet werden</li>
 </ul>
 </td>
 </tr>
