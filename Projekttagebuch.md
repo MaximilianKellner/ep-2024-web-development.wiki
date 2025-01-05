@@ -190,6 +190,7 @@
 <li>Neues Figma Design in den Prototypen eingefügt.</li>
 <li>POC "Progress Indication" implementiert</li>
 <li>Kundenanfragen werden aus JSON gelesen und können auf sharp.js angewendet werden</li>
+<li>ADRs in Wiki entfernt und verlinkt</li> 
 </ul>
 </td>
 </tr>
