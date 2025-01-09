@@ -196,7 +196,13 @@
 </tr>
   <tr>
     <td>06.01.25 - 12.01.25</td>
-    <td></td>
+    <td>
+<ul>
+<li>Design wieter umgesetzt</li>
+<li>axios Anbindung Frontend</li>
+</ul>
+
+</td>
   </tr>
 </tbody>
 </table>
