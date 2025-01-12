@@ -186,7 +186,7 @@
 <td>30.12.24 - 05.01.25</td>
 <td>
 <ul>
-<li>Arbeit am Prototyp</li>
+<li>Anfang der Arbeit am Prototypen</li>
 <li>Neues Figma Design in den Prototypen eingefügt.</li>
 <li>POC "Progress Indication" implementiert</li>
 <li>Kundenanfragen werden aus JSON gelesen und können auf sharp.js angewendet werden</li>
@@ -198,9 +198,14 @@
     <td>06.01.25 - 12.01.25</td>
     <td>
 <ul>
-<li>Design wieter umgesetzt</li>
-<li>axios Anbindung Frontend</li>
-<li>Progress bar Frontend</li>
+<li>Arbeit am Prototypen:</li>
+<ul>
+<li>Design weiter umgesetzt</li>
+<li>Axios Anbindung Frontend</li>
+<li>Server-sent Events</li>
+<li>Event-driven Architecture</li>
+<li>Features: Upload, Download, Progress Indication (SSE, Progress Bars)</li>
+</ul>
 </ul>
 
 </td>
