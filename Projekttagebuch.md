@@ -200,6 +200,7 @@
 <ul>
 <li>Design wieter umgesetzt</li>
 <li>axios Anbindung Frontend</li>
+<li>Progress bar Frontend</li>
 </ul>
 
 </td>
