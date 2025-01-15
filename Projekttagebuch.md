@@ -210,5 +210,27 @@
 
 </td>
   </tr>
+
+<tr>
+    <td>13.01.25 - 19.01.25</td>
+    <td>
+<ul>
+<li>Arbeit am Prototypen:</li>
+<ul>
+<li>Download bereich</li>
+
+
+</ul>
+</ul>
+
+<ul>
+<li>Design Prozess ins Wiki hinzugefügt</li>
+
+
+</ul>
+
+</td>
+  </tr>
+
 </tbody>
 </table>
