@@ -13,13 +13,10 @@ Auf Basis dieser Farben war es das Ziel, ein Design zu entwerfen, welches es dem
 ## Light Design v1
 ![light-v1 (Klein)](https://github.com/user-attachments/assets/ec48c4b4-8c04-4c63-87c5-4290a9a7e2e8)
 
-### Light Design v2
 ![light-v2 (Klein)](https://github.com/user-attachments/assets/89f7db7e-74d5-41e0-98af-c4e01a233579)
 
-### Light Design v3
 ![light-v3 (Klein)](https://github.com/user-attachments/assets/e031969d-77c4-406a-a0dc-b0b3e2dd330b)
 
-### Light Design v3-test
 ![light-v3-test (Klein)](https://github.com/user-attachments/assets/432e0ff5-10e6-40da-aaf9-987fc16516c3)
 
 ## Finales Design
