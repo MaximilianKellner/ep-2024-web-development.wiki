@@ -218,7 +218,7 @@
 <li>Arbeit am Prototypen:</li>
 <ul>
 <li>Download bereich</li>
-
+<li>Bessere (fehler-)Medlungen Frontend</li>
 
 </ul>
 </ul>
