@@ -3,30 +3,44 @@ Zu Beginn bestand das Hauptziel darin, ein passendes Farbschema für die Applika
     Renard Serie
     10,12,16,20,25,31.5,40,50,63,100
 
-![Group 28](https://github.com/user-attachments/assets/a3f37c12-0814-44a0-8618-5c044bf1fc36)
-![Group 29](https://github.com/user-attachments/assets/b58b4fda-fa92-48f1-a0e2-6c6ea3364a87)
-![Frame 96](https://github.com/user-attachments/assets/360bf62a-7c8b-4f5c-9ed2-999c9bb0a490)
+![color-dark-1](https://github.com/user-attachments/assets/a3f37c12-0814-44a0-8618-5c044bf1fc36)
+![color-light-1](https://github.com/user-attachments/assets/b58b4fda-fa92-48f1-a0e2-6c6ea3364a87)
+![Font](https://github.com/user-attachments/assets/360bf62a-7c8b-4f5c-9ed2-999c9bb0a490)
 
 Auf Basis dieser Farben war es das Ziel, ein Design zu entwerfen, welches es dem User ermöglicht, einfach Dateien hochzuladen und immer einen guten Überblick über die hochzuladenden sowie die optimierten Dateien zu haben. Teamintern haben wir uns _anfänglich_ für das helle Design entschieden. Zu Beginn war es die Idee, die Applikation in zwei Hälften zu unterteilen und so eine Hälfte für den Upload und die Creditkosten und die andere Hälfte für den Download zu nutzen.
 
-![dark-idea](https://github.com/user-attachments/assets/d6b71e23-e941-4284-936c-368b3751653b)
+![dark-idea](https://github.com/user-attachments/assets/b168fc94-f932-47aa-b710-8edce9f7128f)
 ## Light Design v1
-![light v1](https://github.com/user-attachments/assets/47d22d90-5e21-4f3c-9924-f2859668d9b8)
-## Light Design v2
-![light-v2](https://github.com/user-attachments/assets/744b67ff-3f19-406e-aa29-19b5acc559bc)
-## Light Design v3
-![light-v3](https://github.com/user-attachments/assets/e628fb54-ce9b-42c5-81de-2022dbc8a590)
-## Light Design v3-test
-![light-v3-test](https://github.com/user-attachments/assets/336d39ac-aac2-4752-92a1-6ea29e895a37)
+![light-v1 (Klein)](https://github.com/user-attachments/assets/ec48c4b4-8c04-4c63-87c5-4290a9a7e2e8)
+
+### Light Design v2
+![light-v2 (Klein)](https://github.com/user-attachments/assets/89f7db7e-74d5-41e0-98af-c4e01a233579)
+
+### Light Design v3
+![light-v3 (Klein)](https://github.com/user-attachments/assets/e031969d-77c4-406a-a0dc-b0b3e2dd330b)
+
+### Light Design v3-test
+![light-v3-test (Klein)](https://github.com/user-attachments/assets/432e0ff5-10e6-40da-aaf9-987fc16516c3)
 
 ## Finales Design
 Da dieses Design jedoch auch nach einigen iterationen und Feedbackrunden nicht zufriedenstellend war, würde ein neues Design entwickelt. Dieses Verwendet ebenfalls [Jost](https://fonts.google.com/specimen/Jost) als Schriftart. Das Farbschema setzt hier auf ein dunkles Design in verschiedenen Blautönen.
 
+### Farbschema
 ![Group 30](https://github.com/user-attachments/assets/a4017dce-2503-4887-8afd-c9c632e03f1f)
 
-![Dark 1](https://github.com/user-attachments/assets/236ca110-4492-4257-9c12-beb545a96bd2)
-![Dark 2](https://github.com/user-attachments/assets/82c1b046-8ac7-448f-b877-64838ed24f37)
-![Dark 3](https://github.com/user-attachments/assets/823a4348-bfe8-4f37-a2c5-b71d9ac3d529)
+### Design Iterationen
 
+Das Konzept bei diesem Design ist weiterhin ein minimalistisches und klares Design. Allerdings wird hier ein stärkerer Fokus auf Negativraum, Farbe, Glow-effekte und die Bilder gelegt. Dieses Mal ist das Design nicht vertikal in zwei Hälften geteilt, sondern horizontal in Upload und Download Bereich geteilt. Zudem wird der Drag-and-drop Bereich nun genutzt, im darin die ausgewählten Dateien anzuzeigen, diese werden jetzt als quadratisches Vorschaubild angezeigt und haben einen kleinen Button zum Entfernen bzw. einen kreisförmigen Indikator zum Uploadstatus. Die Credits und Kosten für einen Upload werden nun ebenfalls direkt im Upload Bereich angezeigt.
+
+Darunter befindet sich der Downloadbereich, welcher in der Desktopansicht als Tabelle dargestellt ist und wichtige Metadaten mit vergleichsweise viel Negativraum darstellt. Diese Tabelle ist aufgrund des Aufbaus gut sortierbar und bietet einzelne sowie kombinierte Downloads an.
+
+### Dark Design v1
+![Dark 1](https://github.com/user-attachments/assets/236ca110-4492-4257-9c12-beb545a96bd2)
+### Dark Design v2
+![Dark 2](https://github.com/user-attachments/assets/82c1b046-8ac7-448f-b877-64838ed24f37)
+### Dark Design v3
+![Dark 3](https://github.com/user-attachments/assets/823a4348-bfe8-4f37-a2c5-b71d9ac3d529)
+### Dark Design - live
+[live Version - Pages](https://maximiliankellner.github.io/ep-2024-web-development/Prototyp/frontend/index.html)
 
 
