@@ -22,8 +22,14 @@ Auf Basis dieser Farben war es das Ziel, ein Design zu entwerfen, welches es dem
 ## Finales Design
 Da dieses Design jedoch auch nach einigen iterationen und Feedbackrunden nicht zufriedenstellend war, würde ein neues Design entwickelt. Dieses Verwendet ebenfalls [Jost](https://fonts.google.com/specimen/Jost) als Schriftart. Das Farbschema setzt hier auf ein dunkles Design in verschiedenen Blautönen.
 
-### Farbschema
+### Schema
 ![Group 30](https://github.com/user-attachments/assets/a4017dce-2503-4887-8afd-c9c632e03f1f)
+![Font](https://github.com/user-attachments/assets/360bf62a-7c8b-4f5c-9ed2-999c9bb0a490)
+
+
+    Renard Serie
+    10,12,16,20,25,31.5,40,50,63,100
+
 
 ### Design Iterationen
 
