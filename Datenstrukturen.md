@@ -30,7 +30,7 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
   </style>
 </head>
 <body>
-  <h1>Formatted JSON</h1>
+  <h1>Formattierte JSON</h1>
   <pre>
 {
   "customerData": {
