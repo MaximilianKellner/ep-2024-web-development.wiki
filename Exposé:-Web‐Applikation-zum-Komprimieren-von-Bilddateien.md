@@ -117,7 +117,7 @@ Einkommen: 25.000 € (Jahr)
 - Medien an die Format- und Qualitätsanforderunge der jeweiligen Socia-Media Kanäle anpassen
 
 #### Needs
-- Automatisierte Medienbearbeitung für Social-Media-Formate mit Kategoriesierung und Anpassung
+- Automatisierte Medienbearbeitung für Social-Media-Formate mit Kategorisierung und Anpassung
 
 ### Content Manager
 
