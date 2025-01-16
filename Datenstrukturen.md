@@ -19,7 +19,7 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
-  <h1>Formattierte JSON</h1>
+  <h3>Formattierte JSON</h3>
   <pre>
 {
   "customerData": {
