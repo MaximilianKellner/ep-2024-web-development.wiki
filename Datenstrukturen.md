@@ -17,17 +17,6 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Formatted JSON</title>
-  <style>
-    pre {
-      font-family: "Courier New", Courier, monospace;
-      background-color: #f4f4f4;
-      padding: 10px;
-      border-radius: 5px;
-      border: 1px solid #ddd;
-      overflow: auto;
-    }
-  </style>
 </head>
 <body>
   <h1>Formattierte JSON</h1>
