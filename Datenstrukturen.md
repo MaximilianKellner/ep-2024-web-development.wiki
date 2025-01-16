@@ -42,3 +42,4 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 * Hohe Komplexität (Einrichtung, Instandhaltung)
 * Hohe Komplexität bei proportional wenigem Nutzen (s. kleine Anwendungen)
 * Wartungsaufwand
+* Bedarf einer Infrastruktur (s. Cloud-Instanzen oder Server-Monitoring)
