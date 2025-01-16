@@ -3,7 +3,27 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 # Option 1: JSON-Datei
 ## Vorteil
 ## Nachteil
-##Aufbau
+## Aufbau
+{
+    "customerData": {
+        "id": 1,
+        "name": "Max Mustermann",
+        "email": "max.mustermann@example.com",
+        "phone": "+49 123 456789",
+        "address": {
+            "street": "Musterstraße 1",
+            "city": "Musterstadt",
+            "postalCode": "12345",
+            "country": "Deutschland"
+        }
+    },
+    "configSettings": {
+        "credits": "9999",
+        "maxFileInKB": "500",
+        "maxWidthInPX": "500",
+        "bwFilter": true
+    }
+}
 # Option2: Datenbank
 ## Vorteil
 ## Nachteil
