@@ -4,7 +4,7 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 ## Vorteil
 ## Nachteil
 ## Aufbau
-{
+´{
     "customerData": {
         "id": 1,
         "name": "Max Mustermann",
@@ -23,7 +23,7 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
         "maxWidthInPX": "500",
         "bwFilter": true
     }
-}
+}´
 # Option2: Datenbank
 ## Vorteil
 ## Nachteil
