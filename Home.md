@@ -4,6 +4,7 @@
 3. [Markenrecherche](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Marktrecherche)
 4. [POCs](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Proof-of-concepts)
 6. [Designprozess](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Design-Prozess)
+7. [Datenstruktur](#)
 
 ## Ressourcen
 
