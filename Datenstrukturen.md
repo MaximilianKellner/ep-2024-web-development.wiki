@@ -6,7 +6,7 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 ## Aufbau
 
 `{
-  >   "customerData": {
+    "customerData": {
         "id": 1,
         "name": "Max Mustermann",
         "email": "max.mustermann@example.com",
