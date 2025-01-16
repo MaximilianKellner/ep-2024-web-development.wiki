@@ -2,7 +2,14 @@
 Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage, wie Kundenwünsche in unserer Applikation gehandhabt werden. Darunter fallen allgemeine Informationen, wie Kundenname, Ansprechpartner und Anschrift, aber auch Informationen, die für unsere Anwendung eine wichtige Rolle spielen, wie die Anzahl an Credits und die gewünschte Größe eines Bildes. Dafür stehen uns für die umsetzung zwei Optionen zur Verfügung.
 # Option 1: JSON-Datei
 ## Vorteil
+* Einfache Implementierung
+* Flexibilität (JSON ist schemalos -> lässt sich leicht anpassen)
+* Lesbarkeit (s. Debugging)
+* Portabilität
+* Leichtgewicht (Performance!)
 ## Nachteil
+* Bei großen Datenmengen schwer zu managen
+* Erlauben keinen gleichzeitigen Zugriff
 ## Aufbau
 
 `{
@@ -27,4 +34,11 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 }`
 # Option2: Datenbank
 ## Vorteil
+* Effizienz bei großen Mengen an Daten
+* Datenintegrität/-sicherheit
+* Paralleler Zugriff
+* Datenverknüpfungen (s. JOINS)
 ## Nachteil
+* Hohe Komplexität (Einrichtung, Instandhaltung)
+* Hohe Komplexität bei proportional wenigem Nutzen (s. kleine Anwendungen)
+* Wartungsaufwand
