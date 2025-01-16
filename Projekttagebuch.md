@@ -219,6 +219,9 @@
 <ul>
 <li>Download bereich</li>
 <li>Bessere (fehler-)Medlungen Frontend</li>
+<li>Handling von zu kleinen Dateien</li>
+<li>Autom. Rotieren von Fotos (Handy -> EXIF)</li>
+
 
 </ul>
 </ul>
