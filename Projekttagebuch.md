@@ -218,17 +218,16 @@
 <li>Arbeit am Prototypen:</li>
 <ul>
 <li>Download bereich</li>
-<li>Bessere (fehler-)Medlungen Frontend</li>
+<li>Bessere (Fehler-)Meldungen Frontend</li>
 <li>Handling von zu kleinen Dateien</li>
 <li>Autom. Rotieren von Fotos (Handy -> EXIF)</li>
-
-
+<li>Persistenz mit PostreSQL implementiert</li>
 </ul>
 </ul>
 
 <ul>
 <li>Design Prozess ins Wiki hinzugefügt</li>
-
+<li>ADRs zu Persistez verfasst</li>
 
 </ul>
 
