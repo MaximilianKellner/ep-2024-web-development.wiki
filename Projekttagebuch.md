@@ -227,7 +227,7 @@
 
 <ul>
 <li>Design Prozess ins Wiki hinzugefügt</li>
-<li>ADRs zu Persistez verfasst</li>
+<li>ADRs zu Persistenz verfasst</li>
 
 </ul>
 
