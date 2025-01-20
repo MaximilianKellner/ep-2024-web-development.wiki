@@ -7,7 +7,7 @@
 ![ep-architektur drawio (2)](https://github.com/user-attachments/assets/1af466a2-5d78-4c0f-9945-8c912f3fe1ee)
 
 ## Anmerkungen:
-Folgende Änderungen ergeben sich (auch) aus der Konkretisierung der genutzten Technologie:
+Folgende Änderungen ergeben sich (auch) aus der Konkretisierung der genutzten Technologien:
 - Ergänzung: Server-sent Events
 - Ergänzung: Event-driven architecture
 - Vereinfachte Modularisierung
