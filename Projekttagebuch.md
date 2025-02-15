@@ -234,5 +234,39 @@
 </td>
   </tr>
 
+  <tr>
+    <td>10.01.25 - 16.01.25</td>
+    <td>
+<ul>
+<li>Arbeit am Prototypen:</li>
+<ul>
+<li>Admin Bereich: Design und Code</li>
+<li>Hauptseite: Download selected + kleine Improvements</li>
+<li>   </li>
+<li>   </li>
+<li>   </li>
+</ul>
+</ul>
+
+</td>
+  </tr>
+
+<tr>
+    <td>17.01.25 - 23.01.25</td>
+    <td>
+<ul>
+<li>Arbeit am Prototypen:</li>
+<ul>
+<li> </li>
+<li> </li>
+<li>   </li>
+<li>   </li>
+<li>   </li>
+</ul>
+</ul>
+
+</td>
+  </tr>
+
 </tbody>
 </table>
