@@ -80,3 +80,10 @@ CREATE TABLE admin (
     password_hash TEXT NOT NULL,
 );
 ```
+### Beispieldaten
+```
+INSERT INTO customer (customer_name, email, expiration_date, credits, img_url, max_file_size, max_px_width) VALUES
+('Stava', 'contact@stava.com', '2026-12-31', 100, 'https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fcdn.hashnode.com%2Fres%2Fhashnode%2Fimage%2Fupload%2Fv1654952873734%2FaCWW9H1li.png', 5000, 1000),
+('OpenAI', 'support@openai.com', '2025-11-30', 200, 'https://mrvian.com/wp-content/uploads/2023/02/logo-open-ai.png', 1000, 2560),
+('Mozilla', 'info@mozilla.org', '2027-06-15', 150, 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg', 8000, 840);
+```
