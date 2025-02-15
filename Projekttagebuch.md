@@ -246,7 +246,12 @@
 <li>   </li>
 <li>   </li>
 </ul>
+
+<li>Datenstruktur Festlegung & Dokumentation</li>
+<li>Wiki Clean-up   </li>
 </ul>
+
+
 
 </td>
   </tr>
@@ -263,6 +268,9 @@
 <li>   </li>
 <li>   </li>
 </ul>
+
+<li>   </li>
+<li>   </li>
 </ul>
 
 </td>
