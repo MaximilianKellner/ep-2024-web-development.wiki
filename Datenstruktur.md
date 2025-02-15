@@ -4,12 +4,14 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 ## Vorteil
 * Einfache Implementierung
 * Flexibilität (JSON ist schemalos -> lässt sich leicht anpassen)
-* Lesbarkeit (s. Debugging)
+* Lesbarkeit, Gut geeignet für Debugging
 * Portabilität
-* Leichtgewicht (Performance!)
+* Leichtgewichtig, Gute Performance für kleinere Datenmengen
+
 ## Nachteil
 * Bei großen Datenmengen schwer zu managen
 * Erlauben keinen gleichzeitigen Zugriff
+
 ## Aufbau
 
 <!DOCTYPE html>
@@ -52,7 +54,29 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 * Paralleler Zugriff
 * Datenverknüpfungen (s. JOINS)
 ## Nachteil
-* Hohe Komplexität (Einrichtung, Instandhaltung)
-* Hohe Komplexität bei proportional wenigem Nutzen (s. kleine Anwendungen)
+* Höhere Komplexität
 * Wartungsaufwand
 * Bedarf einer Infrastruktur (s. Cloud-Instanzen oder Server-Monitoring)
+
+## Ergebnis PostgreSQL
+
+Schlussendlich haben wir uns für eine PostgreSQL Datenbank in folgendem Format entschieden, da es sich besser für größere Datenmengen und parallelen Zugriff eignet. Trotz des höheren Wartungsaufwands überwiegen die Vorteile in Bezug auf Effizienz, Sicherheit und Datenintegrität.
+```
+CREATE TABLE customer (
+    customer_id    SERIAL PRIMARY KEY,
+    customer_name  VARCHAR(255) NOT NULL,
+    email          VARCHAR(320) UNIQUE NOT NULL CHECK (email ~* '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$'),
+    expiration_date DATE NOT NULL,
+    credits        INTEGER DEFAULT 0 CHECK (credits >= 0),
+    img_url        TEXT CHECK (img_url ~* '^(https?://).+'),
+    max_file_size  INTEGER CHECK (max_file_size > 0),
+    max_px_width   INTEGER CHECK (max_px_width > 0)
+	);
+```
+```
+CREATE TABLE admin (
+    admin_id   SERIAL PRIMARY KEY,
+    username   VARCHAR(100) UNIQUE NOT NULL,
+    password_hash TEXT NOT NULL,
+);
+```
