@@ -68,7 +68,7 @@ CREATE TABLE customer (
     email          VARCHAR(320) UNIQUE NOT NULL CHECK (email ~* '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$'),
     expiration_date DATE NOT NULL,
     credits        INTEGER DEFAULT 0 CHECK (credits >= 0),
-    img_url        TEXT CHECK (img_url ~* '^(https?://).+'),
+    img_url        TEXT,
     max_file_size_kb  INTEGER CHECK (max_file_size_kb > 0),
     max_file_width_px   INTEGER CHECK (max_file_width_px > 0)
 	);
@@ -85,5 +85,6 @@ CREATE TABLE admin (
 INSERT INTO customer (customer_name, email, expiration_date, credits, img_url, max_file_size_kb, max_file_width_px) VALUES
 ('Stava', 'contact@stava.com', '2026-12-31', 100, 'https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fcdn.hashnode.com%2Fres%2Fhashnode%2Fimage%2Fupload%2Fv1654952873734%2FaCWW9H1li.png', 5000, 1000),
 ('OpenAI', 'support@openai.com', '2025-11-30', 200, 'https://mrvian.com/wp-content/uploads/2023/02/logo-open-ai.png', 1000, 2560),
-('Mozilla', 'info@mozilla.org', '2027-06-15', 150, 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg', 8000, 840);
+('Mozilla', 'info@mozilla.org', '2027-06-15', 150, 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg', 8000, 840),
+('Kein-Bild', 'Kein-Bild@Kein-Bild.org', '2027-06-15', 150, 'sasdasdasdasd.svg', 8000, 840);
 ```
