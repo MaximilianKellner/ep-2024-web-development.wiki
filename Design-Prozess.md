@@ -44,11 +44,11 @@ Darunter befindet sich der Downloadbereich, welcher in der Desktopansicht als Ta
 ### Dark Design v3
 ![Dark 3](https://github.com/user-attachments/assets/823a4348-bfe8-4f37-a2c5-b71d9ac3d529)
 ### Dark Design v4
-##Serve Nutzer
+## Service Nutzer
 
-##Content Manager
-![Screenshot 2025-02-15 at 23-34-06 OmniMize - Admin](https://github.com/user-attachments/assets/73a0eac0-ce21-4593-8e09-a7508f96d896)
-![Screenshot 2025-02-15 at 23-36-29 Neuen Kunden erstellen](https://github.com/user-attachments/assets/aaeefa11-7ab1-4737-a8a6-a4a788356e2a)
+## Content Manager
+![OmniMize - Admin](https://github.com/user-attachments/assets/ef6c6e0e-6715-48d8-8645-4b2ba3771c9d)
+![OmniMize - Neuen Kunden erstellen](https://github.com/user-attachments/assets/aaeefa11-7ab1-4737-a8a6-a4a788356e2a)
 
 
 ### Dark Design - live
