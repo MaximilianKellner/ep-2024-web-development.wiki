@@ -242,7 +242,7 @@
 <ul>
 <li>Admin Bereich: Design und Code</li>
 <li>Hauptseite: Download selected + kleine Improvements</li>
-<li>   </li>
+<li>Code: Manuelles Testing + Error Handling</li>
 <li>   </li>
 <li>   </li>
 </ul>
