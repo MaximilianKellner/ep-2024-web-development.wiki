@@ -3,7 +3,7 @@
 2. [Projekttagebuch](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Projekttagebuch)
 3. [Markenrecherche](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Marktrecherche)
 4. [Designprozess](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Design-Prozess)
-5. [Datenstrukturen](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Datenstrukturen)
+5. [Datenstrukturen](https://github.com/MaximilianKellner/ep-2024-web-development/wiki/Datenstruktur)
 
 ## Ressourcen
 
