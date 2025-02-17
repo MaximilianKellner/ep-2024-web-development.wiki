@@ -244,11 +244,11 @@
 <li>Hauptseite: Download selected + kleine Improvements</li>
 <li>Code: Manuelles Testing + Error Handling</li>
 <li>Code: Konvertierung von SVG zu PNG   </li>
-<li>Code Implementierung von JWT-Authentification in POC-Ordner   </li>
 </ul>
 
 <li>Datenstruktur Festlegung & Dokumentation</li>
 <li>Wiki Clean-up   </li>
+<li>Code Implementierung von JWT-Authentification in POC-Ordner   </li>
 </ul>
 
 
