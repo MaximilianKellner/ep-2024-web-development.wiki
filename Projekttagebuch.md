@@ -262,8 +262,8 @@
 <ul>
 <li>Arbeit am Prototypen:</li>
 <ul>
-<li> </li>
-<li> </li>
+<li>Create/Edit Customers </li>
+<li>Suchfunktion </li>
 <li>   </li>
 <li>   </li>
 <li>   </li>
