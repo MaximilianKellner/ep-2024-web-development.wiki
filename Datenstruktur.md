@@ -70,14 +70,15 @@ CREATE TABLE customer (
     credits        INTEGER DEFAULT 0 CHECK (credits >= 0),
     img_url        TEXT,
     max_file_size_kb  INTEGER CHECK (max_file_size_kb > 0),
-    max_file_width_px   INTEGER CHECK (max_file_width_px > 0)
-	);
+    max_file_width_px INTEGER CHECK (max_file_width_px > 0),
+    link_token UUID DEFAULT gen_random_uuid() UNIQUE NOT NULL
+);
 ```
 ```
 CREATE TABLE admin (
     admin_id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     username   VARCHAR(100) UNIQUE NOT NULL,
-    password_hash TEXT NOT NULL,
+    password_hash TEXT NOT NULL
 );
 ```
 ### Beispieldaten
