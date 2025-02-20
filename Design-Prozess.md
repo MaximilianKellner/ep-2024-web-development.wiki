@@ -45,6 +45,7 @@ Darunter befindet sich der Downloadbereich, welcher in der Desktopansicht als Ta
 ![Dark 3](https://github.com/user-attachments/assets/823a4348-bfe8-4f37-a2c5-b71d9ac3d529)
 ### Dark Design v4
 ## Service Nutzer
+![Service-nutzer-seite](https://github.com/user-attachments/assets/dbbe49ba-1ee2-4704-ae0b-38359b969621)
 
 ## Content Manager
 ![OmniMize - Admin](https://github.com/user-attachments/assets/ef6c6e0e-6715-48d8-8645-4b2ba3771c9d)
