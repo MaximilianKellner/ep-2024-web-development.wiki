@@ -264,7 +264,7 @@
 <ul>
 <li>Create/Edit Customers </li>
 <li>Suchfunktion </li>
-<li>Mobile Design Header, Cards und Tabelle</li>
+<li>Mobile Design (Header, Cards und Tabelle)</li>
 <li>   </li>
 <li>   </li>
 </ul>
