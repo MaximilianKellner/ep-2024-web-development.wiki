@@ -265,8 +265,8 @@
 <li>Create/Edit Customers </li>
 <li>Suchfunktion </li>
 <li>Mobile Design (Header, Cards und Tabelle)</li>
-<li>   </li>
-<li>   </li>
+<li>Erste Implemetierung von JWT in Prototyp (Login) -> Anfang der Woche</li>
+<li>Fertigstellung JWT mit Logout und Time Management -> Ende der Woche</li>
 </ul>
 
 <li>   </li>
