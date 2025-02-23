@@ -49,7 +49,7 @@ Darunter befindet sich der Downloadbereich, welcher in der Desktopansicht als Ta
 
 ## Content Manager
 ![OmniMize - Admin](https://github.com/user-attachments/assets/ad3a4183-31f9-4ab9-b530-f180adb44b43)
-![OmniMize - Kunden bearbeiten](https://github.com/user-attachments/assets/3d6af831-da48-4f31-907a-7f95635036fd)
+![OmniMize - Kunden bearbeiten](https://github.com/user-attachments/assets/4a1f0486-3454-4410-bb47-661b9823f713)
 
 
 ### Mobile
