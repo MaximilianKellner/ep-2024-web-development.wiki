@@ -58,9 +58,11 @@ Um in unserem Projekt auf Kundenanforderungen einzugehen, stellt sich die Frage,
 * Wartungsaufwand
 * Bedarf einer Infrastruktur (s. Cloud-Instanzen oder Server-Monitoring)
 
-## Ergebnis PostgreSQL
+# Ergebnis der Entscheidung: PostgreSQL
 
 Schlussendlich haben wir uns für eine PostgreSQL Datenbank in folgendem Format entschieden, da es sich besser für größere Datenmengen und parallelen Zugriff eignet. Trotz des höheren Wartungsaufwands überwiegen die Vorteile in Bezug auf Effizienz, Sicherheit und Datenintegrität.
+
+## Anlegen des DB-Schemas
 ```
 CREATE TABLE customer (
     customer_id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -81,6 +83,17 @@ CREATE TABLE admin (
     password_hash TEXT NOT NULL
 );
 ```
+
+```
+CREATE VIEW active_customer AS
+SELECT * FROM customer
+WHERE expiration_date >= CURRENT_DATE;
+```
+
+```
+CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+```
+
 ### Beispieldaten
 ```
 INSERT INTO customer (customer_name, email, expiration_date, credits, img_url, max_file_size_kb, max_file_width_px) VALUES
