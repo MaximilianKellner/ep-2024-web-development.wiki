@@ -176,27 +176,26 @@
 <td>23.12.24 - 29.12.24</td>
 <td>
 <ul>
-<li>ADR "E-Mail Notification" überarbeitet und ergänzt</li>
+<li>ADR "E-Mail Notification" &uuml;berarbeitet und erg&auml;nzt</li>
 <li>Am neuen Figma Design arbeiten</li>
 </ul>
 </td>
 </tr>
-
 <tr>
 <td>30.12.24 - 05.01.25</td>
 <td>
 <ul>
 <li>Anfang der Arbeit am Prototypen</li>
-<li>Neues Figma Design in den Prototypen eingefügt.</li>
+<li>Neues Figma Design in den Prototypen eingef&uuml;gt.</li>
 <li>POC "Progress Indication" implementiert</li>
-<li>Kundenanfragen werden aus JSON gelesen und können auf sharp.js angewendet werden</li>
-<li>ADRs in Wiki entfernt und verlinkt</li> 
+<li>Kundenanfragen werden aus JSON gelesen und k&ouml;nnen auf sharp.js angewendet werden</li>
+<li>ADRs in Wiki entfernt und verlinkt</li>
 </ul>
 </td>
 </tr>
-  <tr>
-    <td>06.01.25 - 12.01.25</td>
-    <td>
+<tr>
+<td>06.01.25 - 12.01.25</td>
+<td>
 <ul>
 <li>Arbeit am Prototypen:</li>
 <ul>
@@ -207,74 +206,79 @@
 <li>Features: Upload, Download, Progress Indication (SSE, Progress Bars)</li>
 </ul>
 </ul>
-
 </td>
-  </tr>
-
+</tr>
 <tr>
-    <td>13.01.25 - 19.01.25</td>
-    <td>
+<td>13.01.25 - 19.01.25</td>
+<td>
 <ul>
 <li>Arbeit am Prototypen:</li>
 <ul>
 <li>Download bereich</li>
 <li>Bessere (Fehler-)Meldungen Frontend</li>
 <li>Handling von zu kleinen Dateien</li>
-<li>Autom. Rotieren von Fotos (Handy -> EXIF)</li>
+<li>Autom. Rotieren von Fotos (Handy -&gt; EXIF)</li>
 <li>Persistenz mit PostreSQL implementiert</li>
 </ul>
 </ul>
-
 <ul>
-<li>Design Prozess ins Wiki hinzugefügt</li>
+<li>Design Prozess ins Wiki hinzugef&uuml;gt</li>
 <li>ADRs zu Persistenz verfasst</li>
-
 </ul>
-
 </td>
-  </tr>
-
-  <tr>
-    <td>10.01.25 - 16.01.25</td>
-    <td>
+</tr>
+<tr>
+<td>10.01.25 - 16.01.25</td>
+<td>
 <ul>
 <li>Arbeit am Prototypen:</li>
 <ul>
 <li>Admin Bereich: Design und Code</li>
 <li>Hauptseite: Download selected + kleine Improvements</li>
 <li>Code: Manuelles Testing + Error Handling</li>
-<li>Code: Konvertierung von SVG zu PNG   </li>
+<li>Code: Konvertierung von SVG zu PNG</li>
 </ul>
-
-<li>Datenstruktur Festlegung & Dokumentation</li>
-<li>Wiki Clean-up   </li>
-<li>Code Implementierung von JWT-Authentification in POC-Ordner   </li>
+<li>Datenstruktur Festlegung &amp; Dokumentation</li>
+<li>Wiki Clean-up</li>
+<li>Code Implementierung von JWT-Authentification in POC-Ordner</li>
 </ul>
-
-
-
 </td>
-  </tr>
-
+</tr>
 <tr>
-    <td>17.01.25 - 23.01.25</td>
-    <td>
+<td>17.01.25 - 23.01.25</td>
+<td>
 <ul>
 <li>Arbeit am Prototypen:</li>
 <ul>
-<li>Create/Edit Customers </li>
-<li>Suchfunktion </li>
+<li>Create/Edit Customers</li>
+<li>Suchfunktion</li>
 <li>Mobile Design (Header, Cards und Tabelle)</li>
-<li>Erste Implemetierung von JWT in Prototyp (Login) -> Anfang der Woche</li>
-<li>Fertigstellung JWT mit Logout und Time Management -> Ende der Woche</li>
+<li>Erste Implemetierung von JWT in Prototyp (Login) -&gt; Anfang der Woche</li>
+<li>Fertigstellung JWT mit Logout und Time Management -&gt; Ende der Woche</li>
+<li>Wiki:</li>
+<ul>
+<li>Datenstruktur erg&auml;nzt: View</li>
+<li>POCs in Code-Ordner verschoben</li>
 </ul>
-
-<li>   </li>
-<li>   </li>
+<li>README.MD:</li>
+<ul>
+<li>Datei&uuml;bersicht</li>
+<li>Naming Conventions</li>
+<li>Vorausetzungen</li>
+<li>Anlegen des DB-Schemas</li>
+<li>Installation</li>
 </ul>
-
+<li>Code:</li>
+<ul>
+<li>Globales Error Handling implementiert</li>
+<li>Link-Tokens, zur erstellung einzigartiger Links</li>
+<li>Auslagern von Variablen in .env</li>
+  <li>DB-Views, um Customer- von Admin-Sicht zu trennen</li>
+<li>E-Mail Benachrichtigungen mit ablaufendem Link und Kunden Kontoerneuerung</li>
+</ul>
+</ul>
+</ul>
 </td>
-  </tr>
-
+</tr>
 </tbody>
 </table>
