@@ -255,6 +255,15 @@
 <li>Mobile Design (Header, Cards und Tabelle)</li>
 <li>Erste Implemetierung von JWT in Prototyp (Login) -&gt; Anfang der Woche</li>
 <li>Fertigstellung JWT mit Logout und Time Management -&gt; Ende der Woche</li>
+<li>Code:</li>
+<ul>
+<li>Globales Error Handling implementiert</li>
+<li>Link-Tokens, zur erstellung einzigartiger Links</li>
+<li>Auslagern von Variablen in .env</li>
+  <li>DB-Views, um Customer- von Admin-Sicht zu trennen</li>
+<li>E-Mail Benachrichtigungen mit ablaufendem Link und Kunden Kontoerneuerung</li>
+</ul>
+</ul>
 <li>Wiki:</li>
 <ul>
 <li>Datenstruktur erg&auml;nzt: View</li>
@@ -267,15 +276,6 @@
 <li>Vorausetzungen</li>
 <li>Anlegen des DB-Schemas</li>
 <li>Installation</li>
-</ul>
-<li>Code:</li>
-<ul>
-<li>Globales Error Handling implementiert</li>
-<li>Link-Tokens, zur erstellung einzigartiger Links</li>
-<li>Auslagern von Variablen in .env</li>
-  <li>DB-Views, um Customer- von Admin-Sicht zu trennen</li>
-<li>E-Mail Benachrichtigungen mit ablaufendem Link und Kunden Kontoerneuerung</li>
-</ul>
 </ul>
 </ul>
 </td>
