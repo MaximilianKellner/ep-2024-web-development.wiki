@@ -96,9 +96,13 @@ CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 
 ### Beispieldaten
 ```
-INSERT INTO customer (customer_name, email, expiration_date, credits, img_url, max_file_size_kb, max_file_width_px) VALUES
-('Stava', 'contact@stava.com', '2026-12-31', 100, 'https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fcdn.hashnode.com%2Fres%2Fhashnode%2Fimage%2Fupload%2Fv1654952873734%2FaCWW9H1li.png', 5000, 1000),
-('OpenAI', 'support@openai.com', '2025-11-30', 200, 'https://mrvian.com/wp-content/uploads/2023/02/logo-open-ai.png', 1000, 2560),
-('Mozilla', 'info@mozilla.org', '2027-06-15', 150, 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg', 8000, 840),
-('Kein-Bild-test', 'Kein-Bild@Kein-Bild.org', '2027-06-15', 150, 'fehlerhafte-url-zum-testen', 8000, 840);
+
+'Stava', 'contact@stava.com', 'https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fcdn.hashnode.com%2Fres%2Fhashnode%2Fimage%2Fupload%2Fv1654952873734%2FaCWW9H1li.png',
+'OpenAI', 'support@openai.com', 'https://mrvian.com/wp-content/uploads/2023/02/logo-open-ai.png',
+'Mozilla', 'info@mozilla.org', 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg',
+'Kein-Bild-test', 'Kein-Bild@Kein-Bild.org', 'fehlerhafte-url-zum-testen',
+'unter 30 Tage Ablauf', <-Ablaufdatum weniger als 30 Tage in der Zukunft -- Color Code Amber->,
+'unter 5 Tage Ablauf', <-Ablaufdatum weniger als 5 Tage in der Zukunft -- Color Code Rot->,
+'unter 3 Tage Ablauf', <-Kunde bekommt eine Email auf die Angegebene Adresse, dass sein Link bald abläuft->,
+
 ```
