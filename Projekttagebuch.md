@@ -268,6 +268,7 @@
 <ul>
 <li>Datenstruktur erg&auml;nzt: View</li>
 <li>POCs in Code-Ordner verschoben</li>
+<li>Performance ergänzt</li>
 </ul>
 <li>README.MD:</li>
 <ul>
