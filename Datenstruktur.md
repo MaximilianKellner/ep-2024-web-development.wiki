@@ -103,6 +103,6 @@ CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 'Kein-Bild-test', 'Kein-Bild@Kein-Bild.org', 'fehlerhafte-url-zum-testen',
 'unter 30 Tage Ablauf', <-Ablaufdatum weniger als 30 Tage in der Zukunft -- Color Code Amber->,
 'unter 5 Tage Ablauf', <-Ablaufdatum weniger als 5 Tage in der Zukunft -- Color Code Rot->,
-'unter 3 Tage Ablauf', <-Kunde bekommt eine Email auf die Angegebene Adresse, dass sein Link bald abläuft->,
+'unter 3 Tage Ablauf', <-Kunde bekommt eine Email auf die angegebene Adresse, dass sein Link bald abläuft->,
 
 ```
