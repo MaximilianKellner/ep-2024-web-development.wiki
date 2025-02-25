@@ -63,6 +63,8 @@ Darunter befindet sich der Downloadbereich, welcher in der Desktopansicht als Ta
 ![Neuer Zugang](https://github.com/user-attachments/assets/9b06d292-0a7a-4c66-b5f4-b27d0d363918)
 
 ### Dark Design - live
+**_Diese Version ist nicht vollständig testbar, da das Backend hier nicht läuft, sondern lediglich das Frontend über GitHub Pages gehostet wird_**
+
 [live Version - Pages](https://maximiliankellner.github.io/ep-2024-web-development/Prototyp/frontend/index.html)
 
 
