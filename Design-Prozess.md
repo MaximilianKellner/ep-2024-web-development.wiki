@@ -57,7 +57,10 @@ Darunter befindet sich der Downloadbereich, welcher in der Desktopansicht als Ta
 ![admin](https://github.com/user-attachments/assets/656625d7-64da-418a-a649-db59d2be5edd)
 ![mobile-admin-cereate-edit](https://github.com/user-attachments/assets/747b0350-6e2e-4007-91fa-1bafd2ff9ced)
 
+## Email Design
 
+![Link Läuft ab](https://github.com/user-attachments/assets/f4d56970-1818-4dd6-9d92-c216b20dbf7e)
+![Neuer Zugang](https://github.com/user-attachments/assets/9b06d292-0a7a-4c66-b5f4-b27d0d363918)
 
 ### Dark Design - live
 [live Version - Pages](https://maximiliankellner.github.io/ep-2024-web-development/Prototyp/frontend/index.html)
